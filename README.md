@@ -26,8 +26,8 @@ P0:
 
 P0:
 
-- [2. 消息可靠性与幂等性](03-RocketMQ/02-消息可靠性与幂等性.md)
-- [4. RocketMQ事务消息](03-RocketMQ/04-RocketMQ事务消息.md)
+- [1. 消息可靠性与幂等性](03-RocketMQ/01-消息可靠性与幂等性.md)
+- [3. RocketMQ事务消息](03-RocketMQ/03-RocketMQ事务消息.md)
 
 ### 04. Spring
 
