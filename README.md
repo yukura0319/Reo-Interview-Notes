@@ -13,6 +13,7 @@ P0：
 - [3. Redis持久化](01-Redis/03-Redis持久化.md)
 - [4. 过期与淘汰策略](01-Redis/04-过期与淘汰策略.md)
 - [5. Redis分布式锁](01-Redis/05-Redis分布式锁.md)
+- [6. Redis数据结构](01-Redis/06-Redis数据结构.md)
 
 ### 02. MySQL
 
