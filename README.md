@@ -1,6 +1,6 @@
-# Java-Backend-Notes
+# Interview-Notes
 
-Java 后端面试知识库，从核心概念、底层原理到工程实践，持续输出个人理解与技术总结。
+Java + Agent 后端面试知识库，从核心概念、底层原理到工程实践，持续输出个人理解与技术总结。
 
 ## 目录
 
@@ -30,6 +30,8 @@ P0:
 - [3. RocketMQ事务消息](Java/03-RocketMQ/03-RocketMQ事务消息.md)
 
 ### 04. Spring
+
+P0:
 
 - [1. AOP](Java/04-Spring/01-AOP.md)
 - [2. Spring事务管理](Java/04-Spring/02-Spring事务管理.md)
