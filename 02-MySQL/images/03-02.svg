@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="490" viewBox="0 0 1100 490">
+<title>同一个查询事务在 RC 和 RR 下分别会读到多少余额？</title>
+<rect width="1100" height="490" fill="white"/>
+<g font-family="Arial, Microsoft YaHei, sans-serif">
+<rect x="6" y="6" width="1088" height="478" rx="16" fill="#f8fbff" stroke="#cad7e7" stroke-width="1.6"/>
+<text x="34" y="52" font-size="29" text-anchor="start" fill="#142b49" font-weight="700">转账事务提交后，再查一次余额会变吗？</text>
+<text x="100" y="108" font-size="22" text-anchor="middle" fill="#506786" font-weight="700">执行顺序</text>
+<text x="326" y="108" font-size="22" text-anchor="middle" fill="#142b49" font-weight="700">事务 2（转账）</text>
+<text x="622" y="108" font-size="22" text-anchor="middle" fill="#225aa7" font-weight="700">事务 1（RC 下查询）</text>
+<text x="925" y="108" font-size="22" text-anchor="middle" fill="#087568" font-weight="700">事务 1（RR 下查询）</text>
+<path d="M32 127H1068 M176 127V456 M467 127V456 M776 127V456" stroke="#cad7e7" fill="none" stroke-width="1.5"/>
+<path d="M100 170V429" stroke="#506786" fill="none" stroke-width="2"/>
+<circle cx="100" cy="173" r="19" fill="#425674"/>
+<text x="100" y="180" font-size="20" text-anchor="middle" fill="white" font-weight="700">1</text>
+<rect x="190" y="142" width="262" height="62" rx="12" fill="#e9eff7" stroke="none" stroke-width="1.6"/>
+<text x="321" y="181" font-size="22" text-anchor="middle" fill="#142b49" font-weight="700">1000 元改为 500 元</text>
+<circle cx="100" cy="254" r="19" fill="#425674"/>
+<text x="100" y="261" font-size="20" text-anchor="middle" fill="white" font-weight="700">2</text>
+<text x="321" y="262" font-size="21" text-anchor="middle" fill="#506786" font-weight="400">尚未提交</text>
+<rect x="485" y="219" width="274" height="70" rx="12" fill="#e1edff" stroke="none" stroke-width="1.6"/>
+<text x="622" y="248" font-size="23" text-anchor="middle" fill="#225aa7" font-weight="700">第一次查  1000 元</text>
+<text x="622" y="276" font-size="19" text-anchor="middle" fill="#142b49" font-weight="400">生成 ReadView</text>
+<rect x="788" y="219" width="274" height="70" rx="12" fill="#dcf5ef" stroke="none" stroke-width="1.6"/>
+<text x="925" y="248" font-size="23" text-anchor="middle" fill="#087568" font-weight="700">第一次查  1000 元</text>
+<text x="925" y="276" font-size="19" text-anchor="middle" fill="#142b49" font-weight="400">生成 ReadView</text>
+<circle cx="100" cy="335" r="19" fill="#425674"/>
+<text x="100" y="342" font-size="20" text-anchor="middle" fill="white" font-weight="700">3</text>
+<rect x="190" y="304" width="262" height="62" rx="12" fill="#e9eff7" stroke="none" stroke-width="1.6"/>
+<text x="321" y="343" font-size="22" text-anchor="middle" fill="#142b49" font-weight="700">提交事务</text>
+<circle cx="100" cy="416" r="19" fill="#425674"/>
+<text x="100" y="423" font-size="20" text-anchor="middle" fill="white" font-weight="700">4</text>
+<text x="321" y="424" font-size="21" text-anchor="middle" fill="#506786" font-weight="400">已提交</text>
+<rect x="485" y="381" width="274" height="70" rx="12" fill="#e1edff" stroke="none" stroke-width="1.6"/>
+<text x="622" y="410" font-size="23" text-anchor="middle" fill="#225aa7" font-weight="700">第二次查  500 元</text>
+<text x="622" y="438" font-size="19" text-anchor="middle" fill="#142b49" font-weight="400">重新生成 ReadView</text>
+<rect x="788" y="381" width="274" height="70" rx="12" fill="#dcf5ef" stroke="none" stroke-width="1.6"/>
+<text x="925" y="410" font-size="23" text-anchor="middle" fill="#087568" font-weight="700">第二次查  1000 元</text>
+<text x="925" y="438" font-size="19" text-anchor="middle" fill="#142b49" font-weight="400">复用第一次的 ReadView</text>
+</g>
+</svg>

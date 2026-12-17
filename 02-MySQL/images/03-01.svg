@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="378" viewBox="0 0 1100 378">
+<title>沿着回滚指针还原余额的历史版本</title>
+<rect width="1100" height="378" fill="white"/>
+<g font-family="Arial, Microsoft YaHei, sans-serif">
+<rect x="6" y="6" width="1088" height="366" rx="16" fill="#f8fbff" stroke="#cad7e7" stroke-width="1.6"/>
+<text x="34" y="52" font-size="30" text-anchor="start" fill="#142b49" font-weight="700">MVCC 版本链</text>
+<text x="34" y="88" font-size="22" text-anchor="start" fill="#506786" font-weight="400">A 的余额原来是 1200 元，先改成了 1000 元，又改成了 500 元。</text>
+<rect x="34" y="116" width="292" height="202" rx="12" fill="white" stroke="#cad7e7" stroke-width="1.6"/>
+<rect x="35" y="117" width="290" height="48" rx="12" fill="#e1edff" stroke="none" stroke-width="1.6"/>
+<text x="180" y="149" font-size="23" text-anchor="middle" fill="#225aa7" font-weight="700">当前记录</text>
+<text x="180" y="206" font-size="27" text-anchor="middle" fill="#142b49" font-weight="700">余额  500 元</text>
+<path d="M34 224h292 M34 271h292" stroke="#cad7e7" fill="none" stroke-width="1.5"/>
+<text x="52" y="255" font-size="19" text-anchor="start" fill="#506786" font-weight="400">DB_TRX_ID</text>
+<text x="286" y="255" font-size="21" text-anchor="middle" fill="#142b49" font-weight="700">103</text>
+<text x="52" y="301" font-size="19" text-anchor="start" fill="#506786" font-weight="400">DB_ROLL_PTR</text>
+<circle cx="286" cy="294" r="6" fill="#d44c39"/><path d="M286 294h79v-89h30" stroke="#d44c39" stroke-width="3" fill="none"/><path d="M391 198l12 7-12 7Z" fill="#d44c39"/>
+<rect x="404" y="116" width="292" height="202" rx="12" fill="white" stroke="#cad7e7" stroke-width="1.6"/>
+<rect x="405" y="117" width="290" height="48" rx="12" fill="#dcf5ef" stroke="none" stroke-width="1.6"/>
+<text x="550" y="149" font-size="23" text-anchor="middle" fill="#087568" font-weight="700">上一个版本</text>
+<text x="550" y="206" font-size="27" text-anchor="middle" fill="#142b49" font-weight="700">余额  1000 元</text>
+<path d="M404 224h292 M404 271h292" stroke="#cad7e7" fill="none" stroke-width="1.5"/>
+<text x="422" y="255" font-size="19" text-anchor="start" fill="#506786" font-weight="400">DB_TRX_ID</text>
+<text x="656" y="255" font-size="21" text-anchor="middle" fill="#142b49" font-weight="700">102</text>
+<text x="422" y="301" font-size="19" text-anchor="start" fill="#506786" font-weight="400">DB_ROLL_PTR</text>
+<circle cx="656" cy="294" r="6" fill="#d44c39"/><path d="M656 294h79v-89h30" stroke="#d44c39" stroke-width="3" fill="none"/><path d="M761 198l12 7-12 7Z" fill="#d44c39"/>
+<rect x="774" y="116" width="292" height="202" rx="12" fill="white" stroke="#cad7e7" stroke-width="1.6"/>
+<rect x="775" y="117" width="290" height="48" rx="12" fill="#dcf5ef" stroke="none" stroke-width="1.6"/>
+<text x="920" y="149" font-size="23" text-anchor="middle" fill="#087568" font-weight="700">更早的版本</text>
+<text x="920" y="206" font-size="27" text-anchor="middle" fill="#142b49" font-weight="700">余额  1200 元</text>
+<path d="M774 224h292 M774 271h292" stroke="#cad7e7" fill="none" stroke-width="1.5"/>
+<text x="792" y="255" font-size="19" text-anchor="start" fill="#506786" font-weight="400">DB_TRX_ID</text>
+<text x="1026" y="255" font-size="21" text-anchor="middle" fill="#142b49" font-weight="700">101</text>
+<text x="792" y="301" font-size="19" text-anchor="start" fill="#506786" font-weight="400">DB_ROLL_PTR</text>
+<text x="1026" y="298" font-size="25" text-anchor="middle" fill="#506786" font-weight="700">···</text>
+<text x="550" y="354" font-size="21" text-anchor="middle" fill="#506786" font-weight="400">沿着回滚指针找到 undo log，就能逐个还原出之前的版本。</text>
+</g>
+</svg>
