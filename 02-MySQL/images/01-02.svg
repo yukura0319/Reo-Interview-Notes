@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 810" width="1100" height="810">
+<title>同样的 11 条记录，B 树和 B+ 树分别怎么存？</title>
+<defs>
+  <marker id="down" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path fill="#425674" d="M0 0L7 3.5L0 7Z"/></marker>
+  <marker id="link" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto-start-reverse"><path fill="#d44c39" d="M0 0L6 3L0 6Z"/></marker>
+</defs>
+<rect width="1100" height="810" fill="white"/>
+<g font-family="Arial, Microsoft YaHei, sans-serif" fill="#142b49" font-size="21">
+<rect x="6" y="6" width="1088" height="435" rx="16" fill="#f8fbff" stroke="#cad7e7" stroke-width="1.6"/>
+<rect x="6" y="455" width="1088" height="348" rx="16" fill="#f8fbff" stroke="#cad7e7" stroke-width="1.6"/>
+<text x="34" y="50" font-size="30" font-weight="700">B 树</text>
+<text x="124" y="49" font-size="23" font-weight="400">每一层都存数据</text>
+<text x="34" y="500" font-size="30" font-weight="700">B+ 树</text>
+<text x="135" y="499" font-size="23" font-weight="400">只有叶子节点存数据</text>
+<rect x="797" y="29" width="32" height="23" rx="4" fill="#70d3ff" stroke="#344c68" stroke-width="1.6"/>
+<text x="841" y="49" font-size="21" font-weight="400">键值</text>
+<rect x="928" y="29" width="32" height="23" rx="4" fill="#b4f3ad" stroke="#344c68" stroke-width="1.6"/>
+<text x="972" y="49" font-size="21" font-weight="400">数据</text>
+<path d="M505 144 L222 201" stroke="#425674" stroke-width="2.5" marker-end="url(#down)"/>
+<path d="M555 144 L758 201" stroke="#425674" stroke-width="2.5" marker-end="url(#down)"/>
+<path d="M198 275 L120 341" stroke="#425674" stroke-width="2.5" marker-end="url(#down)"/>
+<path d="M246 275 L335 341" stroke="#425674" stroke-width="2.5" marker-end="url(#down)"/>
+<path d="M706 275 L550 341" stroke="#425674" stroke-width="2.5" marker-end="url(#down)"/>
+<path d="M758 275 L765 341" stroke="#425674" stroke-width="2.5" marker-end="url(#down)"/>
+<path d="M810 275 L980 341" stroke="#425674" stroke-width="2.5" marker-end="url(#down)"/>
+<g text-anchor="middle">
+<rect x="498" y="76" width="64" height="36" rx="0" fill="#70d3ff" stroke="#344c68" stroke-width="1.6"/>
+<text x="530" y="102" font-size="23" font-weight="700">29</text>
+<rect x="498" y="112" width="64" height="32" rx="0" fill="#b4f3ad" stroke="#344c68" stroke-width="1.6"/>
+<text x="530" y="135" font-size="19" font-weight="400">D29</text>
+<rect x="495" y="73" width="70" height="74" rx="5" fill="none" stroke="#db790a" stroke-width="3"/>
+</g>
+<g text-anchor="middle">
+<rect x="190" y="207" width="64" height="36" rx="0" fill="#70d3ff" stroke="#344c68" stroke-width="1.6"/>
+<text x="222" y="233" font-size="23" font-weight="700">12</text>
+<rect x="190" y="243" width="64" height="32" rx="0" fill="#b4f3ad" stroke="#344c68" stroke-width="1.6"/>
+<text x="222" y="266" font-size="19" font-weight="400">D12</text>
+</g>
+<g text-anchor="middle">
+<rect x="694" y="207" width="64" height="36" rx="0" fill="#70d3ff" stroke="#344c68" stroke-width="1.6"/>
+<text x="726" y="233" font-size="23" font-weight="700">38</text>
+<rect x="694" y="243" width="64" height="32" rx="0" fill="#b4f3ad" stroke="#344c68" stroke-width="1.6"/>
+<text x="726" y="266" font-size="19" font-weight="400">D38</text>
+<rect x="758" y="207" width="64" height="36" rx="0" fill="#70d3ff" stroke="#344c68" stroke-width="1.6"/>
+<text x="790" y="233" font-size="23" font-weight="700">55</text>
+<rect x="758" y="243" width="64" height="32" rx="0" fill="#b4f3ad" stroke="#344c68" stroke-width="1.6"/>
+<text x="790" y="266" font-size="19" font-weight="400">D55</text>
+</g>
+<g text-anchor="middle">
+<rect x="88" y="347" width="64" height="36" rx="0" fill="#70d3ff" stroke="#344c68" stroke-width="1.6"/>
+<text x="120" y="373" font-size="23" font-weight="700">6</text>
+<rect x="88" y="383" width="64" height="32" rx="0" fill="#b4f3ad" stroke="#344c68" stroke-width="1.6"/>
+<text x="120" y="406" font-size="19" font-weight="400">D6</text>
+</g>
+<g text-anchor="middle">
+<rect x="271" y="347" width="64" height="36" rx="0" fill="#70d3ff" stroke="#344c68" stroke-width="1.6"/>
+<text x="303" y="373" font-size="23" font-weight="700">16</text>
+<rect x="271" y="383" width="64" height="32" rx="0" fill="#b4f3ad" stroke="#344c68" stroke-width="1.6"/>
+<text x="303" y="406" font-size="19" font-weight="400">D16</text>
+<rect x="335" y="347" width="64" height="36" rx="0" fill="#70d3ff" stroke="#344c68" stroke-width="1.6"/>
+<text x="367" y="373" font-size="23" font-weight="700">18</text>
+<rect x="335" y="383" width="64" height="32" rx="0" fill="#b4f3ad" stroke="#344c68" stroke-width="1.6"/>
+<text x="367" y="406" font-size="19" font-weight="400">D18</text>
+</g>
+<g text-anchor="middle">
+<rect x="518" y="347" width="64" height="36" rx="0" fill="#70d3ff" stroke="#344c68" stroke-width="1.6"/>
+<text x="550" y="373" font-size="23" font-weight="700">34</text>
+<rect x="518" y="383" width="64" height="32" rx="0" fill="#b4f3ad" stroke="#344c68" stroke-width="1.6"/>
+<text x="550" y="406" font-size="19" font-weight="400">D34</text>
+</g>
+<g text-anchor="middle">
+<rect x="733" y="347" width="64" height="36" rx="0" fill="#70d3ff" stroke="#344c68" stroke-width="1.6"/>
+<text x="765" y="373" font-size="23" font-weight="700">45</text>
+<rect x="733" y="383" width="64" height="32" rx="0" fill="#b4f3ad" stroke="#344c68" stroke-width="1.6"/>
+<text x="765" y="406" font-size="19" font-weight="400">D45</text>
+</g>
+<g text-anchor="middle">
+<rect x="916" y="347" width="64" height="36" rx="0" fill="#70d3ff" stroke="#344c68" stroke-width="1.6"/>
+<text x="948" y="373" font-size="23" font-weight="700">58</text>
+<rect x="916" y="383" width="64" height="32" rx="0" fill="#b4f3ad" stroke="#344c68" stroke-width="1.6"/>
+<text x="948" y="406" font-size="19" font-weight="400">D58</text>
+<rect x="980" y="347" width="64" height="36" rx="0" fill="#70d3ff" stroke="#344c68" stroke-width="1.6"/>
+<text x="1012" y="373" font-size="23" font-weight="700">62</text>
+<rect x="980" y="383" width="64" height="32" rx="0" fill="#b4f3ad" stroke="#344c68" stroke-width="1.6"/>
+<text x="1012" y="406" font-size="19" font-weight="400">D62</text>
+</g>
+<text x="602" y="119" font-size="21" font-weight="400">查 29，在根节点就能拿到 D29。</text>
+<path d="M350 592 L120 686" stroke="#425674" stroke-width="2.5" marker-end="url(#down)"/>
+<path d="M450 592 L335 686" stroke="#425674" stroke-width="2.5" marker-end="url(#down)"/>
+<path d="M550 592 L550 686" stroke="#425674" stroke-width="2.5" marker-end="url(#down)"/>
+<path d="M650 592 L765 686" stroke="#425674" stroke-width="2.5" marker-end="url(#down)"/>
+<path d="M750 592 L980 686" stroke="#425674" stroke-width="2.5" marker-end="url(#down)"/>
+<g text-anchor="middle">
+<rect x="350" y="556" width="100" height="36" rx="0" fill="#70d3ff" stroke="#344c68" stroke-width="1.6"/>
+<text x="400" y="582" font-size="23" font-weight="700">16</text>
+<rect x="450" y="556" width="100" height="36" rx="0" fill="#70d3ff" stroke="#344c68" stroke-width="1.6"/>
+<text x="500" y="582" font-size="23" font-weight="700">29</text>
+<rect x="447" y="553" width="106" height="42" rx="5" fill="none" stroke="#db790a" stroke-width="3"/>
+<rect x="550" y="556" width="100" height="36" rx="0" fill="#70d3ff" stroke="#344c68" stroke-width="1.6"/>
+<text x="600" y="582" font-size="23" font-weight="700">45</text>
+<rect x="650" y="556" width="100" height="36" rx="0" fill="#70d3ff" stroke="#344c68" stroke-width="1.6"/>
+<text x="700" y="582" font-size="23" font-weight="700">58</text>
+</g>
+<text x="34" y="581" font-size="21" font-weight="400">查 29，还得往下找。</text>
+<g text-anchor="middle">
+<rect x="62" y="692" width="58" height="36" rx="0" fill="#70d3ff" stroke="#344c68" stroke-width="1.6"/>
+<text x="91" y="718" font-size="23" font-weight="700">6</text>
+<rect x="62" y="728" width="58" height="32" rx="0" fill="#b4f3ad" stroke="#344c68" stroke-width="1.6"/>
+<text x="91" y="751" font-size="19" font-weight="400">D6</text>
+<rect x="120" y="692" width="58" height="36" rx="0" fill="#70d3ff" stroke="#344c68" stroke-width="1.6"/>
+<text x="149" y="718" font-size="23" font-weight="700">12</text>
+<rect x="120" y="728" width="58" height="32" rx="0" fill="#b4f3ad" stroke="#344c68" stroke-width="1.6"/>
+<text x="149" y="751" font-size="19" font-weight="400">D12</text>
+</g>
+<g text-anchor="middle">
+<rect x="277" y="692" width="58" height="36" rx="0" fill="#70d3ff" stroke="#344c68" stroke-width="1.6"/>
+<text x="306" y="718" font-size="23" font-weight="700">16</text>
+<rect x="277" y="728" width="58" height="32" rx="0" fill="#b4f3ad" stroke="#344c68" stroke-width="1.6"/>
+<text x="306" y="751" font-size="19" font-weight="400">D16</text>
+<rect x="335" y="692" width="58" height="36" rx="0" fill="#70d3ff" stroke="#344c68" stroke-width="1.6"/>
+<text x="364" y="718" font-size="23" font-weight="700">18</text>
+<rect x="335" y="728" width="58" height="32" rx="0" fill="#b4f3ad" stroke="#344c68" stroke-width="1.6"/>
+<text x="364" y="751" font-size="19" font-weight="400">D18</text>
+</g>
+<path d="M187 726 H268" stroke="#d44c39" stroke-width="3" marker-start="url(#link)" marker-end="url(#link)"/>
+<g text-anchor="middle">
+<rect x="463" y="692" width="58" height="36" rx="0" fill="#70d3ff" stroke="#344c68" stroke-width="1.6"/>
+<text x="492" y="718" font-size="23" font-weight="700">29</text>
+<rect x="463" y="728" width="58" height="32" rx="0" fill="#b4f3ad" stroke="#344c68" stroke-width="1.6"/>
+<text x="492" y="751" font-size="19" font-weight="400">D29</text>
+<rect x="460" y="689" width="64" height="74" rx="5" fill="none" stroke="#db790a" stroke-width="3"/>
+<rect x="521" y="692" width="58" height="36" rx="0" fill="#70d3ff" stroke="#344c68" stroke-width="1.6"/>
+<text x="550" y="718" font-size="23" font-weight="700">34</text>
+<rect x="521" y="728" width="58" height="32" rx="0" fill="#b4f3ad" stroke="#344c68" stroke-width="1.6"/>
+<text x="550" y="751" font-size="19" font-weight="400">D34</text>
+<rect x="579" y="692" width="58" height="36" rx="0" fill="#70d3ff" stroke="#344c68" stroke-width="1.6"/>
+<text x="608" y="718" font-size="23" font-weight="700">38</text>
+<rect x="579" y="728" width="58" height="32" rx="0" fill="#b4f3ad" stroke="#344c68" stroke-width="1.6"/>
+<text x="608" y="751" font-size="19" font-weight="400">D38</text>
+</g>
+<path d="M402 726 H454" stroke="#d44c39" stroke-width="3" marker-start="url(#link)" marker-end="url(#link)"/>
+<g text-anchor="middle">
+<rect x="707" y="692" width="58" height="36" rx="0" fill="#70d3ff" stroke="#344c68" stroke-width="1.6"/>
+<text x="736" y="718" font-size="23" font-weight="700">45</text>
+<rect x="707" y="728" width="58" height="32" rx="0" fill="#b4f3ad" stroke="#344c68" stroke-width="1.6"/>
+<text x="736" y="751" font-size="19" font-weight="400">D45</text>
+<rect x="765" y="692" width="58" height="36" rx="0" fill="#70d3ff" stroke="#344c68" stroke-width="1.6"/>
+<text x="794" y="718" font-size="23" font-weight="700">55</text>
+<rect x="765" y="728" width="58" height="32" rx="0" fill="#b4f3ad" stroke="#344c68" stroke-width="1.6"/>
+<text x="794" y="751" font-size="19" font-weight="400">D55</text>
+</g>
+<path d="M646 726 H698" stroke="#d44c39" stroke-width="3" marker-start="url(#link)" marker-end="url(#link)"/>
+<g text-anchor="middle">
+<rect x="922" y="692" width="58" height="36" rx="0" fill="#70d3ff" stroke="#344c68" stroke-width="1.6"/>
+<text x="951" y="718" font-size="23" font-weight="700">58</text>
+<rect x="922" y="728" width="58" height="32" rx="0" fill="#b4f3ad" stroke="#344c68" stroke-width="1.6"/>
+<text x="951" y="751" font-size="19" font-weight="400">D58</text>
+<rect x="980" y="692" width="58" height="36" rx="0" fill="#70d3ff" stroke="#344c68" stroke-width="1.6"/>
+<text x="1009" y="718" font-size="23" font-weight="700">62</text>
+<rect x="980" y="728" width="58" height="32" rx="0" fill="#b4f3ad" stroke="#344c68" stroke-width="1.6"/>
+<text x="1009" y="751" font-size="19" font-weight="400">D62</text>
+</g>
+<path d="M832 726 H913" stroke="#d44c39" stroke-width="3" marker-start="url(#link)" marker-end="url(#link)"/>
+<text x="420" y="790" font-size="20" font-weight="400">叶子节点通过双向链表连接</text>
+</g>
+</svg>
