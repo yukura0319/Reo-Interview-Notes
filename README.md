@@ -20,7 +20,7 @@ P0：
 P0:
 
 - [1. MySQL索引](02-MySQL/01-MySQL索引.md)
-- [3. MySQL事务与MVCC](02-MySQL/03-MySQL事务与MVCC.md)
+- [2. MySQL事务与MVCC](02-MySQL/02-MySQL事务与MVCC.md)
 
 ### 03. RocketMQ
 
