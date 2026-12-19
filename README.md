@@ -44,3 +44,10 @@ P0:
 P0:
 
 - [2. 线程池](Java/05-JUC/02-线程池.md)
+
+### Agent
+
+#### 01. Agent
+
+- [1. Agent基础与Workflow](Agent/01-Agent/01-Agent基础与Workflow.md)
+- [2. Function Calling](<Agent/01-Agent/02-Function Calling.md>)
