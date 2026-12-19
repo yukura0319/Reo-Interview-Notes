@@ -29,6 +29,7 @@ P0:
 P0:
 
 - [1. 消息可靠性与幂等性](Java/03-RocketMQ/01-消息可靠性与幂等性.md)
+- [2. 顺序消息与延迟消息](Java/03-RocketMQ/02-顺序消息与延迟消息.md)
 - [3. RocketMQ事务消息](Java/03-RocketMQ/03-RocketMQ事务消息.md)
 
 #### 04. Spring
