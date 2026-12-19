@@ -49,5 +49,26 @@ P0:
 
 #### 01. Agent
 
+P0:
+
 - [1. Agent基础与Workflow](Agent/01-Agent/01-Agent基础与Workflow.md)
 - [2. Function Calling](<Agent/01-Agent/02-Function Calling.md>)
+
+#### 02.Agent范式
+
+P0:
+
+- [1. ReAct与Tool Use](<Agent/02-Agent范式/01-ReAct与Tool Use.md>)
+
+#### 03.Skills
+
+P0:
+
+- [1. Skills 基础与渐进式披露](<Agent/03-Skills/01-Skills 基础与渐进式披露.md>)
+- [2. Skills评测体系](Agent/03-Skills/02-Skills评测体系.md)
+
+#### 04.上下文管理
+
+P0:
+
+- [1.Agent上下文组成与管理](Agent/04-上下文管理/01-Agent上下文组成与管理.md)
