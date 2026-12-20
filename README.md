@@ -53,6 +53,7 @@ P0:
 
 - [1. Agent基础与Workflow](Agent/01-Agent/01-Agent基础与Workflow.md)
 - [2. Function Calling](<Agent/01-Agent/02-Function Calling.md>)
+- [3. Agent 执行机制与终止条件](<Agent/01-Agent/03-Agent 执行机制与终止条件.md>)
 
 #### 02.Agent范式
 

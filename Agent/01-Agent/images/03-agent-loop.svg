@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="310" viewBox="0 0 900 310" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="20" fill="#203b58" text-anchor="middle" role="img">
+  <title>搜索词变了，缺少的恢复规则仍然没有找到</title>
+  <defs>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3 0 6Z" fill="#536981"/></marker>
+  </defs>
+  <rect width="900" height="310" rx="18" fill="white"/>
+  <text x="26" y="40" font-size="23" font-weight="bold" text-anchor="start">要查的是「过期后能否恢复」</text>
+  <text x="874" y="39" text-anchor="end" fill="#536981">假设连续两次没有新信息就停止</text>
+  <g fill="#edf5ff" stroke="#b7d3f4">
+    <rect x="25" y="67" width="250" height="136" rx="13"/>
+    <rect x="325" y="67" width="250" height="136" rx="13"/>
+    <rect x="625" y="67" width="250" height="136" rx="13"/>
+  </g>
+  <g stroke="#536981" stroke-width="2.5" marker-end="url(#arrow)" fill="none">
+    <path d="M282 135H317"/><path d="M582 135H617"/><path d="M750 205V235"/>
+  </g>
+  <g font-weight="bold" font-size="22">
+    <text x="150" y="105">积分过期</text>
+    <text x="450" y="105">过期积分恢复</text>
+    <text x="750" y="105">失效积分找回</text>
+  </g>
+  <g fill="#536981">
+    <text x="150" y="144">《积分有效期说明》</text>
+    <text x="450" y="144">《积分有效期说明》</text>
+    <text x="750" y="144">《积分有效期说明》</text>
+  </g>
+  <text x="150" y="181" fill="#1f619d">只查到有效期</text>
+  <g fill="#995219">
+    <text x="450" y="181">第 1 次没有新信息</text>
+    <text x="750" y="181">第 2 次没有新信息</text>
+  </g>
+  <rect x="25" y="242" width="850" height="52" rx="12" fill="#fff2dc"/>
+  <text x="450" y="275" fill="#874612" font-weight="bold">停止搜索，告诉用户暂时无法确认过期后能否恢复</text>
+</svg>
