@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="469" viewBox="0 0 960 469" role="img" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<title>同一份排名下四个指标的计算</title>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0 0L6 3 0 6Z" fill="#536981"/></marker></defs>
+<rect width="960" height="469" rx="18" fill="white"/>
+<text x="480" y="40" fill="#203b58" font-size="26" font-weight="700" text-anchor="middle">规则 A 排第 2，规则 B 排第 6，只取前 5 条</text>
+<rect x="20" y="74" width="749" height="141" rx="12" fill="#f4f8fe" stroke="none"/>
+<text x="394" y="104" fill="#175bb0" font-size="20" font-weight="600" text-anchor="middle">交给模型的 5 条文档</text>
+<text x="861" y="104" fill="#a4520c" font-size="20" font-weight="600" text-anchor="middle">未入选</text>
+<rect x="31" y="124" width="131" height="51" rx="12" fill="#fff" stroke="none"/>
+<text x="96.5" y="156.5" fill="#536981" font-size="20" font-weight="600" text-anchor="middle">活动介绍</text>
+<text x="96" y="202" fill="#536981" font-size="18" font-weight="400" text-anchor="middle">第 1 名</text>
+<rect x="183" y="124" width="131" height="51" rx="12" fill="#def6ed" stroke="none"/>
+<text x="248.5" y="156.5" fill="#087458" font-size="20" font-weight="600" text-anchor="middle">规则 A</text>
+<text x="248" y="202" fill="#536981" font-size="18" font-weight="400" text-anchor="middle">第 2 名</text>
+<rect x="335" y="124" width="131" height="51" rx="12" fill="#fff" stroke="none"/>
+<text x="400.5" y="156.5" fill="#536981" font-size="20" font-weight="600" text-anchor="middle">积分有效期</text>
+<text x="400" y="202" fill="#536981" font-size="18" font-weight="400" text-anchor="middle">第 3 名</text>
+<rect x="487" y="124" width="131" height="51" rx="12" fill="#fff" stroke="none"/>
+<text x="552.5" y="156.5" fill="#536981" font-size="20" font-weight="600" text-anchor="middle">报名时间</text>
+<text x="552" y="202" fill="#536981" font-size="18" font-weight="400" text-anchor="middle">第 4 名</text>
+<rect x="639" y="124" width="131" height="51" rx="12" fill="#fff" stroke="none"/>
+<text x="704.5" y="156.5" fill="#536981" font-size="20" font-weight="600" text-anchor="middle">积分抵扣</text>
+<text x="704" y="202" fill="#536981" font-size="18" font-weight="400" text-anchor="middle">第 5 名</text>
+<rect x="791" y="124" width="131" height="51" rx="12" fill="#fff0d8" stroke="none"/>
+<text x="856.5" y="156.5" fill="#a4520c" font-size="20" font-weight="600" text-anchor="middle">规则 B</text>
+<text x="856" y="202" fill="#536981" font-size="18" font-weight="400" text-anchor="middle">第 6 名</text>
+<path d="M780 66v158" fill="none" stroke="#a4520c" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 6"/>
+<rect x="21" y="246" width="220" height="151" rx="12" fill="#f0f4f9" stroke="none"/>
+<text x="131" y="282" fill="#203b58" font-size="22" font-weight="700" text-anchor="middle">Hit@5</text>
+<text x="131" y="333" fill="#175bb0" font-size="30" font-weight="700" text-anchor="middle">1</text>
+<text x="131" y="375" fill="#536981" font-size="19" font-weight="400" text-anchor="middle">至少找到一条</text>
+<rect x="253" y="246" width="220" height="151" rx="12" fill="#f0f4f9" stroke="none"/>
+<text x="363" y="282" fill="#203b58" font-size="22" font-weight="700" text-anchor="middle">Recall@5</text>
+<text x="363" y="333" fill="#175bb0" font-size="30" font-weight="700" text-anchor="middle">1 / 2</text>
+<text x="363" y="375" fill="#536981" font-size="19" font-weight="400" text-anchor="middle">两条规则找到一条</text>
+<rect x="485" y="246" width="220" height="151" rx="12" fill="#f0f4f9" stroke="none"/>
+<text x="595" y="282" fill="#203b58" font-size="22" font-weight="700" text-anchor="middle">Precision@5</text>
+<text x="595" y="333" fill="#175bb0" font-size="30" font-weight="700" text-anchor="middle">1 / 5</text>
+<text x="595" y="375" fill="#536981" font-size="19" font-weight="400" text-anchor="middle">五条结果一条相关</text>
+<rect x="717" y="246" width="220" height="151" rx="12" fill="#f0f4f9" stroke="none"/>
+<text x="827" y="282" fill="#203b58" font-size="22" font-weight="700" text-anchor="middle">RR@5</text>
+<text x="827" y="333" fill="#175bb0" font-size="30" font-weight="700" text-anchor="middle">1 / 2</text>
+<text x="827" y="375" fill="#536981" font-size="19" font-weight="400" text-anchor="middle">首条相关排第二</text>
+<text x="480" y="441" fill="#203b58" font-size="19" font-weight="400" text-anchor="middle">仅 A、B 两个块相关。命中了 A，但缺少 B，仍然无法解释额外赠送的积分怎么扣。</text>
+</svg>

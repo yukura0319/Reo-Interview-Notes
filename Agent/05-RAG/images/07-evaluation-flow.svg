@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="504" viewBox="0 0 960 504" role="img" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<title>沿一次请求排查漏答原因</title>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0 0L6 3 0 6Z" fill="#536981"/></marker></defs>
+<rect width="960" height="504" rx="18" fill="white"/>
+<text x="480" y="40" fill="#203b58" font-size="26" font-weight="700" text-anchor="middle">额外赠送的积分没答，规则 B 在哪一步丢了？</text>
+<text x="231" y="87" fill="#536981" font-size="20" font-weight="600" text-anchor="middle">沿着同一次请求往下查</text>
+<text x="704" y="87" fill="#536981" font-size="20" font-weight="600" text-anchor="middle">第一次缺失时，先查这里</text>
+<rect x="28" y="110" width="404" height="59" rx="12" fill="#e8f2ff" stroke="none"/>
+<text x="230" y="146.85" fill="#175bb0" font-size="21" font-weight="600" text-anchor="middle">知识库有生效的规则 B 吗？</text>
+<rect x="532" y="110" width="400" height="59" rx="12" fill="#fff0d8" stroke="none"/>
+<text x="732" y="146.5" fill="#a4520c" font-size="20" font-weight="600" text-anchor="middle">检查文档版本、解析和切分</text>
+<path d="M438 139h85" fill="none" stroke="#536981" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arrow)" />
+<text x="480" y="129" fill="#a4520c" font-size="18" font-weight="600" text-anchor="middle">否</text>
+<path d="M231 171v31" fill="none" stroke="#536981" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arrow)" />
+<text x="257" y="197" fill="#536981" font-size="18" font-weight="400" text-anchor="middle">是</text>
+<rect x="28" y="211" width="404" height="59" rx="12" fill="#e8f2ff" stroke="none"/>
+<text x="230" y="247.85" fill="#175bb0" font-size="21" font-weight="600" text-anchor="middle">召回的候选里有 B 吗？</text>
+<rect x="532" y="211" width="400" height="59" rx="12" fill="#fff0d8" stroke="none"/>
+<text x="732" y="247.5" fill="#a4520c" font-size="20" font-weight="600" text-anchor="middle">检查查询、过滤条件和召回范围</text>
+<path d="M438 240h85" fill="none" stroke="#536981" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arrow)" />
+<text x="480" y="230" fill="#a4520c" font-size="18" font-weight="600" text-anchor="middle">否</text>
+<path d="M231 272v31" fill="none" stroke="#536981" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arrow)" />
+<text x="257" y="298" fill="#536981" font-size="18" font-weight="400" text-anchor="middle">是</text>
+<rect x="28" y="312" width="404" height="59" rx="12" fill="#e8f2ff" stroke="none"/>
+<text x="230" y="348.85" fill="#175bb0" font-size="21" font-weight="600" text-anchor="middle">实际发给模型的原文里有 B 吗？</text>
+<rect x="532" y="312" width="400" height="59" rx="12" fill="#fff0d8" stroke="none"/>
+<text x="732" y="348.5" fill="#a4520c" font-size="20" font-weight="600" text-anchor="middle">检查重排、去重和上下文截断</text>
+<path d="M438 341h85" fill="none" stroke="#536981" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arrow)" />
+<text x="480" y="331" fill="#a4520c" font-size="18" font-weight="600" text-anchor="middle">否</text>
+<path d="M231 373v31" fill="none" stroke="#536981" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arrow)" />
+<text x="257" y="399" fill="#536981" font-size="18" font-weight="400" text-anchor="middle">是</text>
+<rect x="28" y="413" width="404" height="59" rx="12" fill="#def6ed" stroke="none"/>
+<text x="230" y="449.85" fill="#087458" font-size="21" font-weight="600" text-anchor="middle">回答说清额外积分怎么扣了吗？</text>
+<rect x="532" y="413" width="400" height="59" rx="12" fill="#fff0d8" stroke="none"/>
+<text x="732" y="449.5" fill="#a4520c" font-size="20" font-weight="600" text-anchor="middle">检查模型是否忽略了适用条件</text>
+<path d="M438 442h85" fill="none" stroke="#536981" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arrow)" />
+<text x="480" y="432" fill="#a4520c" font-size="18" font-weight="600" text-anchor="middle">否</text>
+</svg>

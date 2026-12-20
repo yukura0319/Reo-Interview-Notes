@@ -82,3 +82,4 @@ P0:
 - [3. Embedding 与向量数据库](<Agent/05-RAG/03-Embedding 与向量数据库.md>)
 - [4. 混合检索与 Metadata Filtering](<Agent/05-RAG/04-混合检索与 Metadata Filtering.md>)
 - [5. Rerank 重排序](<Agent/05-RAG/05-Rerank 重排序.md>)
+- [7. RAG 评估体系](<Agent/05-RAG/07-RAG 评估体系.md>)
