@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="490" viewBox="0 0 960 490" role="img" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<title>应用层截断后过滤和标准过滤的区别</title>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0 0L6 3 0 6Z" fill="#536981"/></marker></defs>
+<rect width="960" height="490" rx="18" fill="white"/>
+<text x="480" y="40" fill="#203b58" font-size="26" font-weight="700" text-anchor="middle">只要生效规则，过滤放在哪一步？</text>
+<rect x="28" y="71" width="142" height="57" rx="12" fill="#ffeded" stroke="none"/>
+<text x="99" y="106.85" fill="#b33e3e" font-size="21" font-weight="600" text-anchor="middle">1 · 旧版</text>
+<rect x="180" y="71" width="142" height="57" rx="12" fill="#ffeded" stroke="none"/>
+<text x="251" y="106.85" fill="#b33e3e" font-size="21" font-weight="600" text-anchor="middle">2 · 旧版</text>
+<rect x="332" y="71" width="142" height="57" rx="12" fill="#ffeded" stroke="none"/>
+<text x="403" y="106.85" fill="#b33e3e" font-size="21" font-weight="600" text-anchor="middle">3 · 旧版</text>
+<rect x="484" y="71" width="142" height="57" rx="12" fill="#def6ed" stroke="none"/>
+<text x="555" y="106.85" fill="#087458" font-size="21" font-weight="600" text-anchor="middle">4 · 新版</text>
+<rect x="636" y="71" width="142" height="57" rx="12" fill="#def6ed" stroke="none"/>
+<text x="707" y="106.85" fill="#087458" font-size="21" font-weight="600" text-anchor="middle">5 · 新版</text>
+<rect x="788" y="71" width="142" height="57" rx="12" fill="#def6ed" stroke="none"/>
+<text x="859" y="106.85" fill="#087458" font-size="21" font-weight="600" text-anchor="middle">6 · 新版</text>
+<path d="M246 136v35" fill="none" stroke="#536981" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arrow)" />
+<rect x="28" y="179" width="436" height="53" rx="12" fill="#203b58" stroke="none"/>
+<text x="246" y="212.85" fill="#fff" font-size="21" font-weight="600" text-anchor="middle">应用先取前 3 条</text>
+<rect x="28" y="250" width="138" height="48" rx="12" fill="#ffeded" stroke="none"/>
+<text x="97" y="281.35" fill="#b33e3e" font-size="21" font-weight="600" text-anchor="middle">1 · 旧版</text>
+<rect x="177" y="250" width="138" height="48" rx="12" fill="#ffeded" stroke="none"/>
+<text x="246" y="281.35" fill="#b33e3e" font-size="21" font-weight="600" text-anchor="middle">2 · 旧版</text>
+<rect x="326" y="250" width="138" height="48" rx="12" fill="#ffeded" stroke="none"/>
+<text x="395" y="281.35" fill="#b33e3e" font-size="21" font-weight="600" text-anchor="middle">3 · 旧版</text>
+<path d="M246 305v52" fill="none" stroke="#536981" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arrow)" />
+<text x="274" y="338" fill="#536981" font-size="19" font-weight="400" text-anchor="start">再排除旧版</text>
+<rect x="28" y="365" width="436" height="57" rx="12" fill="#ffeded" stroke="none"/>
+<text x="246" y="401.2" fill="#b33e3e" font-size="22" font-weight="600" text-anchor="middle">没有结果</text>
+<path d="M714 136v35" fill="none" stroke="#536981" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arrow)" />
+<rect x="496" y="179" width="436" height="53" rx="12" fill="#203b58" stroke="none"/>
+<text x="714" y="212.85" fill="#fff" font-size="21" font-weight="600" text-anchor="middle">先限定生效版本</text>
+<rect x="496" y="250" width="138" height="48" rx="12" fill="#def6ed" stroke="none"/>
+<text x="565" y="281.35" fill="#087458" font-size="21" font-weight="600" text-anchor="middle">4 · 新版</text>
+<rect x="645" y="250" width="138" height="48" rx="12" fill="#def6ed" stroke="none"/>
+<text x="714" y="281.35" fill="#087458" font-size="21" font-weight="600" text-anchor="middle">5 · 新版</text>
+<rect x="794" y="250" width="138" height="48" rx="12" fill="#def6ed" stroke="none"/>
+<text x="863" y="281.35" fill="#087458" font-size="21" font-weight="600" text-anchor="middle">6 · 新版</text>
+<path d="M714 305v52" fill="none" stroke="#536981" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arrow)" />
+<text x="742" y="338" fill="#536981" font-size="19" font-weight="400" text-anchor="start">再取前 3 条</text>
+<rect x="496" y="365" width="436" height="57" rx="12" fill="#def6ed" stroke="none"/>
+<text x="714" y="401.2" fill="#087458" font-size="22" font-weight="600" text-anchor="middle">返回第 4、5、6 条</text>
+<text x="480" y="462" fill="#536981" font-size="19" font-weight="400" text-anchor="middle">左侧只检查已返回的三条。迭代过滤会继续往后查，直到凑够三条或候选耗尽。</text>
+</svg>

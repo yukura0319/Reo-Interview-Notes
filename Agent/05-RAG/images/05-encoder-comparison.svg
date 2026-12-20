@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="510" viewBox="0 0 960 510" role="img" aria-labelledby="title desc">
+  <title id="title">双编码器与交叉编码器如何给同一条退款规则打分？</title>
+  <desc id="desc">左侧分别编码问题与规则，用两个向量计算相似度。右侧把问题与规则一起编码，退了一件和部分退款在编码时就能交互，模型直接输出相关性得分。</desc>
+  <defs>
+    <style>
+      text { font: 20px "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif; text-anchor: middle; fill: #20334b }
+      .head { font-size: 24px; font-weight: 700 }
+      .q { fill: #175bb0 }
+      .d { fill: #087458 }
+      .note { fill: #485f76; font-size: 19px }
+      .bold { font-weight: 700 }
+      .arrow { fill: none; stroke: #61768b; stroke-width: 2.3; marker-end: url(#tip) }
+    </style>
+    <marker id="tip" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto">
+      <path d="M0 0 6 3 0 6Z" fill="#61768b"/>
+    </marker>
+    <g id="inputs">
+      <rect x="34" y="68" width="196" height="78" rx="13" fill="#e8f2ff" stroke="#9bc1ed"/>
+      <rect x="250" y="68" width="196" height="78" rx="13" fill="#e3f7ef" stroke="#8acdb8"/>
+      <text x="132" y="100" class="q bold">问题</text>
+      <text x="132" y="129" class="q">退了一件，积分呢？</text>
+      <text x="348" y="100" class="d bold">文档</text>
+      <text x="348" y="129" class="d">部分退款按件扣分</text>
+      <path class="arrow" d="M132 147v30"/>
+      <path class="arrow" d="M348 147v30"/>
+    </g>
+  </defs>
+  <rect width="960" height="510" rx="18" fill="#fff"/>
+  <path d="M480 25V485" stroke="#d8e1eb" stroke-width="2"/>
+  <text class="head" x="240" y="44">双编码器 · Bi-Encoder</text>
+  <use href="#inputs"/>
+  <g fill="#f2f5fa" stroke="#bdcbd9">
+    <rect x="34" y="184" width="196" height="54" rx="12"/>
+    <rect x="250" y="184" width="196" height="54" rx="12"/>
+  </g>
+  <text x="132" y="218">编码问题</text>
+  <text x="348" y="218">编码文档</text>
+  <path class="arrow" d="M132 239v26"/>
+  <path class="arrow" d="M348 239v26"/>
+  <text x="132" y="294" class="q">问题向量</text>
+  <text x="348" y="294" class="d">文档向量</text>
+  <g fill="#3278ce">
+    <path d="M68 307h22v22H68zM94 307h22v22H94z" opacity=".45"/>
+    <path d="M120 307h22v22h-22zM172 307h22v22h-22z"/>
+    <path d="M146 307h22v22h-22z" opacity=".22"/>
+  </g>
+  <g fill="#149677">
+    <path d="M284 307h22v22h-22zM362 307h22v22h-22z" opacity=".3"/>
+    <path d="M310 307h22v22h-22zM388 307h22v22h-22z" opacity=".7"/>
+    <path d="M336 307h22v22h-22z"/>
+  </g>
+  <path class="arrow" d="M132 337v20h108v26"/>
+  <path fill="none" stroke="#61768b" stroke-width="2.3" d="M348 337v20H240"/>
+  <rect x="74" y="390" width="332" height="56" rx="13" fill="#203b58"/>
+  <text x="240" y="425" class="bold" style="fill:white">计算两个向量的相似度</text>
+  <text x="240" y="483" class="note">文档向量可以提前算好并复用</text>
+  <g transform="translate(480 0)">
+    <text class="head" x="240" y="44">交叉编码器 · Cross-Encoder</text>
+    <use href="#inputs"/>
+    <rect x="34" y="184" width="412" height="155" rx="14" fill="#f6f8fb" stroke="#bdcbd9"/>
+    <text x="240" y="216" class="bold">联合编码</text>
+    <g fill="none" stroke="#d47a21" stroke-width="2.5">
+      <path d="M132 264Q240 194 348 264"/>
+      <path d="M132 264Q240 334 348 264"/>
+      <path d="M132 264H348" stroke-dasharray="6 5"/>
+    </g>
+    <rect x="65" y="244" width="134" height="40" rx="10" fill="#ddecff"/>
+    <rect x="281" y="244" width="134" height="40" rx="10" fill="#d6f3e8"/>
+    <text x="132" y="271" class="q">退了一件</text>
+    <text x="348" y="271" class="d">部分退款</text>
+    <text x="240" y="325" class="note">编码时，两段文本就能相互影响</text>
+    <path class="arrow" d="M240 340v43"/>
+    <rect x="74" y="390" width="332" height="56" rx="13" fill="#203b58"/>
+    <text x="240" y="425" class="bold" style="fill:white">输出这一对文本的相关性得分</text>
+    <text x="240" y="483" class="note">换个问题，同一条文档也要重新编码</text>
+  </g>
+</svg>

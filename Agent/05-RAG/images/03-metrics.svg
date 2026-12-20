@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="426" viewBox="0 0 960 426" role="img" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<title>夹角、内积与距离对两条规则的排序</title>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0 0L6 3 0 6Z" fill="#536981"/></marker></defs>
+<rect width="960" height="426" rx="18" fill="white"/>
+<text x="480" y="40" fill="#203b58" font-size="26" font-weight="700" text-anchor="middle">同一组向量，为什么换个度量方式就换了排名？</text>
+<path d="M44 290H447" fill="none" stroke="#536981" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arrow)" />
+<path d="M74 316V70" fill="none" stroke="#536981" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arrow)" />
+<path d="M74 130H394V290" fill="none" stroke="#cddae7" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 5"/>
+<path d="M74 290L394 130" fill="none" stroke="#087458" stroke-width="4" stroke-linecap="round" />
+<path d="M74 290H234" fill="none" stroke="#175bb0" stroke-width="5" stroke-linecap="round" />
+<path d="M234 290L394 130" fill="none" stroke="#a4520c" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 6"/>
+<path d="M146 290A72 72 0 0 0 138.4 257.8" fill="none" stroke="#175bb0" stroke-width="2" stroke-linecap="round" />
+<text x="164" y="276" fill="#175bb0" font-size="21" font-weight="400" text-anchor="middle">θ</text>
+<text x="53" y="317" fill="#203b58" font-size="21" font-weight="400" text-anchor="middle">O</text>
+<circle cx="394" cy="130" r="8" fill="#087458"/>
+<circle cx="234" cy="290" r="8" fill="#175bb0"/>
+<text x="355" y="105" fill="#087458" font-size="21" font-weight="700" text-anchor="middle">B = (2, 1)</text>
+<text x="235" y="331" fill="#175bb0" font-size="21" font-weight="700" text-anchor="middle">Q = A = (1, 0)</text>
+<text x="377" y="234" fill="#a4520c" font-size="19" font-weight="400" text-anchor="middle">距离 √2</text>
+<text x="50" y="138" fill="#536981" font-size="18" font-weight="400" text-anchor="middle">1</text>
+<text x="394" y="317" fill="#536981" font-size="18" font-weight="400" text-anchor="middle">2</text>
+<rect x="470" y="81" width="466" height="60" rx="9" fill="#203b58" stroke="none"/>
+<text x="573" y="119" fill="#fff" font-size="20" font-weight="500" text-anchor="middle">度量方式</text>
+<text x="697" y="119" fill="#fff" font-size="20" font-weight="500" text-anchor="middle">A</text>
+<text x="793" y="119" fill="#fff" font-size="20" font-weight="500" text-anchor="middle">B</text>
+<text x="887" y="119" fill="#fff" font-size="20" font-weight="700" text-anchor="middle">优先</text>
+<rect x="470" y="147" width="466" height="60" rx="9" fill="#f0f4f9" stroke="none"/>
+<text x="573" y="185" fill="#203b58" font-size="20" font-weight="500" text-anchor="middle">余弦相似度 ↑</text>
+<text x="697" y="185" fill="#203b58" font-size="20" font-weight="500" text-anchor="middle">1</text>
+<text x="793" y="185" fill="#203b58" font-size="20" font-weight="500" text-anchor="middle">0.894</text>
+<text x="887" y="185" fill="#087458" font-size="20" font-weight="700" text-anchor="middle">A</text>
+<rect x="470" y="213" width="466" height="60" rx="9" fill="#f0f4f9" stroke="none"/>
+<text x="573" y="251" fill="#203b58" font-size="20" font-weight="500" text-anchor="middle">内积 ↑</text>
+<text x="697" y="251" fill="#203b58" font-size="20" font-weight="500" text-anchor="middle">1</text>
+<text x="793" y="251" fill="#203b58" font-size="20" font-weight="500" text-anchor="middle">2</text>
+<text x="887" y="251" fill="#087458" font-size="20" font-weight="700" text-anchor="middle">B</text>
+<rect x="470" y="279" width="466" height="60" rx="9" fill="#f0f4f9" stroke="none"/>
+<text x="573" y="317" fill="#203b58" font-size="20" font-weight="500" text-anchor="middle">欧氏距离平方 ↓</text>
+<text x="697" y="317" fill="#203b58" font-size="20" font-weight="500" text-anchor="middle">0</text>
+<text x="793" y="317" fill="#203b58" font-size="20" font-weight="500" text-anchor="middle">2</text>
+<text x="887" y="317" fill="#087458" font-size="20" font-weight="700" text-anchor="middle">A</text>
+<text x="480" y="397" fill="#536981" font-size="19" font-weight="400" text-anchor="middle">Q 和 A 完全重合。B 的方向有偏差，但它在 Q 方向上的投影更长，所以内积更大。</text>
+</svg>

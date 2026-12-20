@@ -72,3 +72,13 @@ P0:
 P0:
 
 - [1.Agent上下文组成与管理](Agent/04-上下文管理/01-Agent上下文组成与管理.md)
+
+#### 05.RAG
+
+P0:
+
+- [1. RAG基础与执行流程](<Agent/05-RAG/01-RAG 基础与执行流程.md>)
+- [2. 文档切分与父子分块](Agent/05-RAG/02-文档切分与父子分块.md)
+- [3. Embedding 与向量数据库](<Agent/05-RAG/03-Embedding 与向量数据库.md>)
+- [4. 混合检索与 Metadata Filtering](<Agent/05-RAG/04-混合检索与 Metadata Filtering.md>)
+- [5. Rerank 重排序](<Agent/05-RAG/05-Rerank 重排序.md>)

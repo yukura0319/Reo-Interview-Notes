@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="528" viewBox="0 0 960 528" role="img" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<title>从命中的子块 C2 查到父块 P1</title>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0 0L6 3 0 6Z" fill="#536981"/></marker></defs>
+<rect width="960" height="528" rx="18" fill="white"/>
+<text x="480" y="40" fill="#203b58" font-size="26" font-weight="700" text-anchor="middle">用子块检索，按父块 ID 取回完整规则</text>
+<rect x="26" y="75" width="336" height="297" rx="12" fill="#f0f4f9" stroke="none"/>
+<text x="194" y="113" fill="#203b58" font-size="23" font-weight="700" text-anchor="middle">子块向量索引</text>
+<rect x="43" y="135" width="302" height="57" rx="12" fill="#fff" stroke="none"/>
+<text x="194" y="170.5" fill="#536981" font-size="20" font-weight="600" text-anchor="middle">C1　全额退款　→　P1</text>
+<rect x="43" y="209" width="302" height="57" rx="12" fill="#def6ed" stroke="none"/>
+<text x="194" y="244.5" fill="#087458" font-size="20" font-weight="600" text-anchor="middle">C2　部分退款　→　P1</text>
+<rect x="43" y="283" width="302" height="57" rx="12" fill="#fff" stroke="none"/>
+<text x="194" y="318.5" fill="#536981" font-size="20" font-weight="600" text-anchor="middle">C3　满额赠送　→　P1</text>
+<rect x="26" y="437" width="336" height="59" rx="12" fill="#e8f2ff" stroke="none"/>
+<text x="194" y="473.85" fill="#175bb0" font-size="21" font-weight="600" text-anchor="middle">只退一件，积分怎么算？</text>
+<path d="M194 436V404H388V266H350" fill="none" stroke="#536981" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arrow)" />
+<rect x="583" y="75" width="350" height="297" rx="12" fill="#def6ed" stroke="none"/>
+<text x="758" y="113" fill="#087458" font-size="23" font-weight="700" text-anchor="middle">父块原文 · P1</text>
+<text x="758" y="170" fill="#203b58" font-size="21" font-weight="400" text-anchor="middle">全额退款，扣回全部积分</text>
+<text x="758" y="226" fill="#203b58" font-size="21" font-weight="400" text-anchor="middle">部分退款，扣回对应积分</text>
+<text x="758" y="288" fill="#a4520c" font-size="21" font-weight="400" text-anchor="middle">不再满足满额条件时，</text>
+<text x="758" y="321" fill="#a4520c" font-size="21" font-weight="400" text-anchor="middle">还要扣回额外赠送的积分</text>
+<path d="M364 238H574" fill="none" stroke="#536981" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arrow)" />
+<text x="473" y="196" fill="#087458" font-size="21" font-weight="700" text-anchor="middle">命中 C2</text>
+<text x="473" y="222" fill="#087458" font-size="19" font-weight="400" text-anchor="middle">parent_id = P1</text>
+<path d="M758 374V429" fill="none" stroke="#536981" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arrow)" />
+<rect x="583" y="437" width="350" height="59" rx="12" fill="#203b58" stroke="none"/>
+<text x="758" y="473.85" fill="#fff" font-size="21" font-weight="600" text-anchor="middle">完整退款规则交给 LLM</text>
+</svg>

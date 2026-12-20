@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="469" viewBox="0 0 960 469" role="img" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<title>问题向量和规则向量的相对位置示意</title>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0 0L6 3 0 6Z" fill="#536981"/></marker></defs>
+<rect width="960" height="469" rx="18" fill="white"/>
+<text x="480" y="40" fill="#203b58" font-size="26" font-weight="700" text-anchor="middle">“退了一件”和“部分退款”为什么能匹配？</text>
+<rect x="30" y="65" width="900" height="340" rx="12" fill="#f8fafd" stroke="none"/>
+<path d="M72 78v309" fill="none" stroke="#e6edf5" stroke-width="1" stroke-linecap="round" />
+<path d="M146 78v309" fill="none" stroke="#e6edf5" stroke-width="1" stroke-linecap="round" />
+<path d="M220 78v309" fill="none" stroke="#e6edf5" stroke-width="1" stroke-linecap="round" />
+<path d="M294 78v309" fill="none" stroke="#e6edf5" stroke-width="1" stroke-linecap="round" />
+<path d="M368 78v309" fill="none" stroke="#e6edf5" stroke-width="1" stroke-linecap="round" />
+<path d="M442 78v309" fill="none" stroke="#e6edf5" stroke-width="1" stroke-linecap="round" />
+<path d="M516 78v309" fill="none" stroke="#e6edf5" stroke-width="1" stroke-linecap="round" />
+<path d="M590 78v309" fill="none" stroke="#e6edf5" stroke-width="1" stroke-linecap="round" />
+<path d="M664 78v309" fill="none" stroke="#e6edf5" stroke-width="1" stroke-linecap="round" />
+<path d="M738 78v309" fill="none" stroke="#e6edf5" stroke-width="1" stroke-linecap="round" />
+<path d="M812 78v309" fill="none" stroke="#e6edf5" stroke-width="1" stroke-linecap="round" />
+<path d="M886 78v309" fill="none" stroke="#e6edf5" stroke-width="1" stroke-linecap="round" />
+<path d="M49 97h858" fill="none" stroke="#e6edf5" stroke-width="1" stroke-linecap="round" />
+<path d="M49 165h858" fill="none" stroke="#e6edf5" stroke-width="1" stroke-linecap="round" />
+<path d="M49 233h858" fill="none" stroke="#e6edf5" stroke-width="1" stroke-linecap="round" />
+<path d="M49 301h858" fill="none" stroke="#e6edf5" stroke-width="1" stroke-linecap="round" />
+<path d="M49 369h858" fill="none" stroke="#e6edf5" stroke-width="1" stroke-linecap="round" />
+<circle cx="221" cy="126" r="8" fill="#536981"/>
+<text x="240" y="133" fill="#536981" font-size="21" font-weight="400" text-anchor="start">全额退款扣回全部积分</text>
+<circle cx="249" cy="283" r="8" fill="#087458"/>
+<text x="268" y="290" fill="#087458" font-size="21" font-weight="700" text-anchor="start">部分退款扣回对应积分</text>
+<circle cx="628" cy="135" r="8" fill="#536981"/>
+<text x="647" y="142" fill="#536981" font-size="21" font-weight="400" text-anchor="start">优惠券领取</text>
+<circle cx="706" cy="192" r="8" fill="#536981"/>
+<text x="725" y="199" fill="#536981" font-size="21" font-weight="400" text-anchor="start">优惠券过期</text>
+<circle cx="588" cy="303" r="8" fill="#536981"/>
+<text x="607" y="310" fill="#536981" font-size="21" font-weight="400" text-anchor="start">订单发货</text>
+<circle cx="677" cy="352" r="8" fill="#536981"/>
+<text x="696" y="359" fill="#536981" font-size="21" font-weight="400" text-anchor="start">物流查询</text>
+<path d="M211 222L249 283" fill="none" stroke="#087458" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 5"/>
+<circle cx="211" cy="222" r="18" fill="#e8f2ff"/>
+<circle cx="211" cy="222" r="10" fill="#175bb0"/>
+<text x="233" y="230" fill="#175bb0" font-size="22" font-weight="700" text-anchor="start">只退一件，积分怎么算？</text>
+<text x="480" y="442" fill="#536981" font-size="19" font-weight="400" text-anchor="middle">高维向量空间的二维示意。</text>
+</svg>

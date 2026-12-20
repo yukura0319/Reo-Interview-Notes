@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="494" viewBox="0 0 960 494" role="img" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<title>RRF 按排名累加两路得分</title>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0 0L6 3 0 6Z" fill="#536981"/></marker></defs>
+<rect width="960" height="494" rx="18" fill="white"/>
+<text x="480" y="40" fill="#203b58" font-size="26" font-weight="700" text-anchor="middle">两路都排第 2，融合后为什么排第 1？</text>
+<rect x="30" y="69" width="433" height="48" rx="12" fill="#e8f2ff" stroke="none"/>
+<text x="246.5" y="100.35" fill="#175bb0" font-size="21" font-weight="600" text-anchor="middle">向量检索</text>
+<rect x="30" y="127" width="433" height="52" rx="12" fill="#f0f4f9" stroke="none"/>
+<text x="246.5" y="160.35" fill="#203b58" font-size="21" font-weight="600" text-anchor="middle">1  ·  普通退款规则      1 / 61</text>
+<rect x="30" y="187" width="433" height="52" rx="12" fill="#def6ed" stroke="none"/>
+<text x="246.5" y="220.35" fill="#087458" font-size="21" font-weight="600" text-anchor="middle">2  ·  星愿季退款规则      1 / 62</text>
+<path d="M246 241V272H345V299" fill="none" stroke="#536981" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arrow)" />
+<rect x="497" y="69" width="433" height="48" rx="12" fill="#e8f2ff" stroke="none"/>
+<text x="713.5" y="100.35" fill="#175bb0" font-size="21" font-weight="600" text-anchor="middle">BM25</text>
+<rect x="497" y="127" width="433" height="52" rx="12" fill="#f0f4f9" stroke="none"/>
+<text x="713.5" y="160.35" fill="#203b58" font-size="21" font-weight="600" text-anchor="middle">1  ·  星愿季介绍      1 / 61</text>
+<rect x="497" y="187" width="433" height="52" rx="12" fill="#def6ed" stroke="none"/>
+<text x="713.5" y="220.35" fill="#087458" font-size="21" font-weight="600" text-anchor="middle">2  ·  星愿季退款规则      1 / 62</text>
+<path d="M713 241V272H614V299" fill="none" stroke="#536981" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arrow)" />
+<rect x="30" y="307" width="900" height="54" rx="12" fill="#def6ed" stroke="none"/>
+<text x="480" y="341.35" fill="#087458" font-size="21" font-weight="600" text-anchor="middle">第 1 名　星愿季退款规则　　　 1 / 62 + 1 / 62 ≈ 0.0323</text>
+<rect x="30" y="370" width="900" height="54" rx="12" fill="#f0f4f9" stroke="none"/>
+<text x="480" y="404" fill="#203b58" font-size="20" font-weight="600" text-anchor="middle">并列第 2 名　普通退款规则、星愿季介绍　　 各得 1 / 61 ≈ 0.0164</text>
+<text x="480" y="464" fill="#536981" font-size="19" font-weight="400" text-anchor="middle">假设每路只取两条，RRF 的 k = 60。同一文档块按 ID 合并，两路得分相加。</text>
+</svg>

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="455" viewBox="0 0 960 455" role="img" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<title>IVF_FLAT 只搜索一个分区时可能漏掉最近邻</title>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0 0L6 3 0 6Z" fill="#536981"/></marker></defs>
+<rect width="960" height="455" rx="18" fill="white"/>
+<text x="480" y="40" fill="#203b58" font-size="26" font-weight="700" text-anchor="middle">问题离左组中心更近，最近的文档却在右组</text>
+<rect x="20" y="70" width="300" height="307" rx="12" fill="#f7f9fc" stroke="none"/>
+<text x="170" y="110" fill="#203b58" font-size="22" font-weight="700" text-anchor="middle">全量比较</text>
+<circle cx="65" cy="196" r="6" fill="#087458"/>
+<circle cx="139" cy="269" r="6" fill="#087458"/>
+<circle cx="90" cy="167" r="6" fill="#087458"/>
+<circle cx="69" cy="260" r="6" fill="#087458"/>
+<circle cx="121" cy="198" r="6" fill="#087458"/>
+<circle cx="116" cy="251" r="6" fill="#087458"/>
+<circle cx="178" cy="220" r="6" fill="#087458"/>
+<circle cx="276" cy="184" r="6" fill="#087458"/>
+<circle cx="257" cy="273" r="6" fill="#087458"/>
+<circle cx="220" cy="165" r="6" fill="#087458"/>
+<circle cx="244" cy="252" r="6" fill="#087458"/>
+<circle cx="265" cy="226" r="6" fill="#087458"/>
+<circle cx="161" cy="220" r="7" fill="#175bb0"/>
+<circle cx="178" cy="220" r="12" fill="#a4520c"/>
+<circle cx="178" cy="220" r="9" fill="#fff"/>
+<circle cx="178" cy="220" r="6" fill="#087458"/>
+<text x="170" y="345" fill="#087458" font-size="19" font-weight="700" text-anchor="middle">找到右组的最近点</text>
+<rect x="330" y="70" width="300" height="307" rx="12" fill="#f7f9fc" stroke="none"/>
+<text x="480" y="110" fill="#203b58" font-size="22" font-weight="700" text-anchor="middle">IVF · nprobe = 1</text>
+<path d="M480 137v158" fill="none" stroke="#cddae7" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 6"/>
+<path d="M403 220h14M410 213v14" fill="none" stroke="#087458" stroke-width="4" stroke-linecap="round" />
+<path d="M543 220h14M550 213v14" fill="none" stroke="#cddae7" stroke-width="4" stroke-linecap="round" />
+<circle cx="375" cy="196" r="6" fill="#087458"/>
+<circle cx="449" cy="269" r="6" fill="#087458"/>
+<circle cx="400" cy="167" r="6" fill="#087458"/>
+<circle cx="379" cy="260" r="6" fill="#087458"/>
+<circle cx="431" cy="198" r="6" fill="#087458"/>
+<circle cx="426" cy="251" r="6" fill="#087458"/>
+<circle cx="488" cy="220" r="6" fill="#cddae7"/>
+<circle cx="586" cy="184" r="6" fill="#cddae7"/>
+<circle cx="567" cy="273" r="6" fill="#cddae7"/>
+<circle cx="530" cy="165" r="6" fill="#cddae7"/>
+<circle cx="554" cy="252" r="6" fill="#cddae7"/>
+<circle cx="575" cy="226" r="6" fill="#cddae7"/>
+<circle cx="471" cy="220" r="7" fill="#175bb0"/>
+<circle cx="431" cy="198" r="12" fill="#a4520c"/>
+<circle cx="431" cy="198" r="9" fill="#fff"/>
+<circle cx="431" cy="198" r="6" fill="#087458"/>
+<text x="480" y="345" fill="#b33e3e" font-size="19" font-weight="700" text-anchor="middle">只查左组，漏掉最近点</text>
+<rect x="640" y="70" width="300" height="307" rx="12" fill="#f7f9fc" stroke="none"/>
+<text x="790" y="110" fill="#203b58" font-size="22" font-weight="700" text-anchor="middle">IVF · nprobe = 2</text>
+<path d="M790 137v158" fill="none" stroke="#cddae7" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 6"/>
+<path d="M713 220h14M720 213v14" fill="none" stroke="#087458" stroke-width="4" stroke-linecap="round" />
+<path d="M853 220h14M860 213v14" fill="none" stroke="#087458" stroke-width="4" stroke-linecap="round" />
+<circle cx="685" cy="196" r="6" fill="#087458"/>
+<circle cx="759" cy="269" r="6" fill="#087458"/>
+<circle cx="710" cy="167" r="6" fill="#087458"/>
+<circle cx="689" cy="260" r="6" fill="#087458"/>
+<circle cx="741" cy="198" r="6" fill="#087458"/>
+<circle cx="736" cy="251" r="6" fill="#087458"/>
+<circle cx="798" cy="220" r="6" fill="#087458"/>
+<circle cx="896" cy="184" r="6" fill="#087458"/>
+<circle cx="877" cy="273" r="6" fill="#087458"/>
+<circle cx="840" cy="165" r="6" fill="#087458"/>
+<circle cx="864" cy="252" r="6" fill="#087458"/>
+<circle cx="885" cy="226" r="6" fill="#087458"/>
+<circle cx="781" cy="220" r="7" fill="#175bb0"/>
+<circle cx="798" cy="220" r="12" fill="#a4520c"/>
+<circle cx="798" cy="220" r="9" fill="#fff"/>
+<circle cx="798" cy="220" r="6" fill="#087458"/>
+<text x="790" y="345" fill="#087458" font-size="19" font-weight="700" text-anchor="middle">两组都查，找回最近点</text>
+<circle cx="96" cy="416" r="7" fill="#175bb0"/>
+<text x="154" y="423" fill="#203b58" font-size="19" font-weight="400" text-anchor="middle">问题</text>
+<circle cx="266" cy="416" r="6" fill="#087458"/>
+<text x="332" y="423" fill="#203b58" font-size="19" font-weight="400" text-anchor="middle">文档</text>
+<path d="M434 416h14M441 409v14" fill="none" stroke="#087458" stroke-width="4" stroke-linecap="round" />
+<text x="514" y="423" fill="#203b58" font-size="19" font-weight="400" text-anchor="middle">组中心</text>
+<circle cx="622" cy="416" r="10" fill="#a4520c"/>
+<circle cx="622" cy="416" r="7" fill="#fff"/>
+<text x="683" y="423" fill="#203b58" font-size="19" font-weight="400" text-anchor="middle">返回点</text>
+<circle cx="800" cy="416" r="6" fill="#cddae7"/>
+<text x="866" y="423" fill="#203b58" font-size="19" font-weight="400" text-anchor="middle">未搜索</text>
+</svg>
