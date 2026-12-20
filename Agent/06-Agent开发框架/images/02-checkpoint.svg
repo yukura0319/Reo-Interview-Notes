@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="350" viewBox="0 0 960 350" role="img" aria-labelledby="title">
+  <title id="title">同一执行步中，订单查询成功后先保存输出，规则查询失败后单独重试</title>
+  <defs>
+    <style>
+      text {font:20px "Microsoft YaHei","PingFang SC",sans-serif;fill:#203b58;text-anchor:middle}
+      .head {font-size:22px;font-weight:700}
+      .edge {stroke:#536981;stroke-width:2.4;fill:none;marker-end:url(#arrow)}
+    </style>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3 0 6Z" fill="#536981"/></marker>
+  </defs>
+  <rect width="960" height="350" rx="18" fill="white"/>
+  <rect x="213" y="15" width="521" height="320" rx="16" fill="#f6f8fb" stroke="#93a9c5" stroke-dasharray="6 5"/>
+  <text x="473" y="50" class="head">同一个执行步</text>
+  <text x="337" y="87">首次执行</text>
+  <text x="609" y="87">从失败中恢复</text>
+  <g fill="#eaf3ff" stroke="#b5d2f5">
+    <rect x="13" y="135" width="164" height="135" rx="12"/>
+    <rect x="770" y="135" width="178" height="135" rx="12"/>
+  </g>
+  <text x="95" y="171" class="head">上一份快照</text>
+  <text x="95" y="210">已有订单号</text>
+  <text x="95" y="242">和活动名</text>
+  <text x="859" y="171" class="head">下一份快照</text>
+  <text x="859" y="210">已有订单和规则</text>
+  <text x="859" y="242">下一步做判断</text>
+  <g fill="#def5eb">
+    <rect x="232" y="106" width="210" height="83" rx="12"/>
+    <rect x="504" y="106" width="210" height="83" rx="12"/>
+    <rect x="504" y="223" width="210" height="83" rx="12"/>
+  </g>
+  <rect x="232" y="223" width="210" height="83" rx="12" fill="#fff1d9"/>
+  <text x="337" y="140" class="head">查订单成功</text>
+  <text x="337" y="172">单独保存节点输出</text>
+  <text x="609" y="140" class="head">复用订单结果</text>
+  <text x="609" y="172">无需再查订单</text>
+  <text x="337" y="257" class="head">查规则超时</text>
+  <text x="337" y="289">本步尚未完成</text>
+  <text x="609" y="257" class="head">重跑查规则节点</text>
+  <text x="609" y="289">这次查询成功</text>
+  <path class="edge" d="M177 203H194V147H228"/>
+  <path class="edge" d="M194 203V264H228"/>
+  <path class="edge" stroke-dasharray="6 4" d="M442 147H500"/>
+  <path class="edge" d="M442 264H500"/>
+  <path class="edge" d="M714 147H748V203H766"/>
+  <path stroke="#536981" stroke-width="2.4" fill="none" d="M714 264H748V203"/>
+</svg>

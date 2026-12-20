@@ -60,6 +60,7 @@ P0:
 P0:
 
 - [1. ReAct与Tool Use](<Agent/02-Agent范式/01-ReAct与Tool Use.md>)
+- [2. Agent 与确定性工作流选型](<Agent/02-Agent范式/02-Agent 与确定性工作流选型.md>)
 
 #### 03.Skills
 
@@ -83,4 +84,20 @@ P0:
 - [3. Embedding 与向量数据库](<Agent/05-RAG/03-Embedding 与向量数据库.md>)
 - [4. 混合检索与 Metadata Filtering](<Agent/05-RAG/04-混合检索与 Metadata Filtering.md>)
 - [5. Rerank 重排序](<Agent/05-RAG/05-Rerank 重排序.md>)
+- [6. Agentic RAG 与 Query Rewrite](<Agent/05-RAG/06-Agentic RAG 与 Query Rewrite.md>)
 - [7. RAG 评估体系](<Agent/05-RAG/07-RAG 评估体系.md>)
+
+#### 06.Agent开发框架
+
+P0:
+
+- [1. LangChain 与 LangGraph](<Agent/06-Agent开发框架/01-LangChain 与 LangGraph.md>)
+- [2. Checkpoint 与状态管理](<Agent/06-Agent开发框架/02-Checkpoint 与状态管理.md>)
+
+#### 07.Memory
+
+P0:
+
+- [1. Memory 基础与分类](<Agent/07-Memory/01-Memory 基础与分类.md>)
+- [2. 记忆写入与召回机制](Agent/07-Memory/02-记忆写入与召回机制.md)
+- [3. LangGraph Checkpointer 与 Store](<Agent/07-Memory/03-LangGraph Checkpointer 与 Store.md>)

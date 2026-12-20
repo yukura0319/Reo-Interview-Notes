@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="370" viewBox="0 0 960 370" role="img" aria-labelledby="title">
+  <title id="title">两个会话各自保存执行状态，通过同一用户的 Store 共享回复偏好</title>
+  <defs>
+    <style>
+      text {font:20px "Microsoft YaHei","PingFang SC",sans-serif;text-anchor:middle;fill:#203b58}
+      .head {font-size:22px;font-weight:700}
+      .edge {stroke:#536981;stroke-width:2.4;fill:none;marker-end:url(#arrow)}
+    </style>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3 0 6Z" fill="#536981"/></marker>
+  </defs>
+  <rect width="960" height="370" rx="18" fill="white"/>
+  <text x="480" y="38" class="head">Checkpointer 按 thread_id 分别保存会话状态</text>
+  <g fill="#eaf3ff" stroke="#bfd8f7">
+    <rect x="26" y="63" width="414" height="115" rx="14"/>
+    <rect x="520" y="63" width="414" height="115" rx="14"/>
+  </g>
+  <text x="233" y="97" class="head">会话 A · import-101</text>
+  <text x="233" y="129">排查会员导入失败</text>
+  <text x="233" y="157">保留导入日志和排查进度</text>
+  <text x="727" y="97" class="head">会话 B · export-102</text>
+  <text x="727" y="129">咨询订单导出方法</text>
+  <text x="727" y="157">不加载会话 A 的导入日志</text>
+  <path class="edge" d="M233 179V257"/>
+  <path class="edge" d="M727 261V183"/>
+  <text x="321" y="227">put 写入偏好</text>
+  <text x="639" y="227">get 读取偏好</text>
+  <rect x="26" y="262" width="908" height="90" rx="14" fill="#def5eb"/>
+  <text x="480" y="297" class="head">Store · 同一租户下同一用户的 preferences</text>
+  <text x="480" y="332">reply_style：先说结论，再解释原因</text>
+</svg>

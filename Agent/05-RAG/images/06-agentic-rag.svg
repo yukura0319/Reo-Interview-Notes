@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="406" viewBox="0 0 960 406" role="img" aria-labelledby="title">
+  <title id="title">第一轮只查到商品积分规则，第二轮补查额外积分规则，最后合并回答</title>
+  <defs>
+    <style>
+      text { font: 20px "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif; text-anchor: middle; fill: #20334b }
+      .head {font-size:22px; font-weight:700}
+      .label {fill:white; font-weight:700}
+      .line {fill:none; stroke:#536981; stroke-width:2.5; marker-end:url(#arrow)}
+    </style>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3 0 6Z" fill="#536981"/></marker>
+  </defs>
+  <rect width="960" height="406" rx="18" fill="white"/>
+  <rect x="24" y="18" width="912" height="54" rx="12" fill="#edf4ff"/>
+  <text x="480" y="53" class="head">星愿季部分退款后不再满足满额条件，两笔积分分别怎么算？</text>
+  <g fill="#203b58">
+    <rect x="24" y="95" width="122" height="76" rx="12"/>
+    <rect x="24" y="221" width="122" height="76" rx="12"/>
+    <rect x="24" y="341" width="122" height="48" rx="12"/>
+  </g>
+  <g class="head">
+    <text class="label" x="85" y="140">第一轮</text>
+    <text class="label" x="85" y="266">第二轮</text>
+    <text class="label" x="85" y="372">合并回答</text>
+  </g>
+  <rect x="167" y="95" width="351" height="76" rx="12" fill="#e3f6ef"/>
+  <text x="342" y="125" class="head">商品积分 · 已查到</text>
+  <text x="342" y="155">扣回退款商品对应的积分</text>
+  <rect x="564" y="95" width="372" height="76" rx="12" fill="#fff1d9" stroke="#c48c36" stroke-dasharray="6 4"/>
+  <text x="750" y="125" class="head">额外积分 · 还缺规则</text>
+  <text x="750" y="155">不够满额了，还能保留吗？</text>
+  <path class="line" d="M750 172V217"/>
+  <text x="818" y="203">只补查这一项</text>
+  <rect x="564" y="221" width="372" height="76" rx="12" fill="#e3f6ef"/>
+  <text x="750" y="251" class="head">额外积分 · 已查到</text>
+  <text x="750" y="281">不再满足满额条件时，扣回额外积分</text>
+  <path class="line" d="M342 172V336"/>
+  <text x="342" y="266" stroke="white" stroke-width="14" paint-order="stroke">保留第一轮的规则</text>
+  <path class="line" d="M750 298V336"/>
+  <rect x="167" y="341" width="769" height="48" rx="12" fill="#edf4ff"/>
+  <text x="551" y="373" class="head">扣回退掉那件商品对应的积分，也扣回满额额外赠送的积分</text>
+</svg>

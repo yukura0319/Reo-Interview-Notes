@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="378" viewBox="0 0 960 378" role="img" aria-labelledby="title">
+  <title id="title">本次调用只带入报错摘要和相关案例，完整日志与无关案例不传给模型</title>
+  <defs>
+    <style>
+      text {font:20px "Microsoft YaHei","PingFang SC",sans-serif;fill:#203b58;text-anchor:middle}
+      .head {font-size:23px;font-weight:700}
+      .hint {font-size:18px;fill:#536981}
+      .edge {stroke:#536981;stroke-width:2.4;fill:none;marker-end:url(#arrow)}
+    </style>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3 0 6Z" fill="#536981"/></marker>
+  </defs>
+  <rect width="960" height="378" rx="18" fill="white"/>
+  <rect x="18" y="18" width="320" height="158" rx="14" fill="#eaf3ff"/>
+  <text x="178" y="55" class="head">短期记忆 · 当前会话</text>
+  <text x="178" y="93" class="hint">完整日志留在会话里</text>
+  <rect x="33" y="110" width="290" height="50" rx="9" fill="white"/>
+  <text x="178" y="143">断言失败的几行日志</text>
+  <rect x="18" y="202" width="320" height="158" rx="14" fill="#def5eb"/>
+  <text x="178" y="239" class="head">长期记忆 · 历史案例</text>
+  <rect x="33" y="256" width="290" height="50" rx="9" fill="white"/>
+  <text x="178" y="289">上次优惠券过期的案例</text>
+  <text x="178" y="338" class="hint">跳过无关的依赖下载案例</text>
+  <rect x="474" y="18" width="468" height="342" rx="14" fill="#f1f4f8"/>
+  <text x="708" y="55" class="head">本次调用的上下文</text>
+  <text x="708" y="92">用户问「这次也是券过期了吗？」</text>
+  <rect x="489" y="110" width="438" height="50" rx="9" fill="#dbeaff"/>
+  <text x="708" y="143">这次的报错：预期 90 元，实际 100 元</text>
+  <rect x="489" y="256" width="438" height="50" rx="9" fill="#cef0df"/>
+  <text x="708" y="289">上次的原因：测试时间超过了券的有效期</text>
+  <text x="708" y="216" class="head">这次的原因还需要核实</text>
+  <path class="edge" d="M324 135H485"/>
+  <path class="edge" d="M324 281H485"/>
+  <text x="405" y="118" class="hint">提取摘要</text>
+  <text x="405" y="264" class="hint">检索相关案例</text>
+</svg>

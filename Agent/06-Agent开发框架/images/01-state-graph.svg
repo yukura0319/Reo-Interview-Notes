@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="430" viewBox="0 0 960 430" role="img" aria-labelledby="title">
+  <title id="title">星愿季积分申诉的状态图，补查规则后回到判断节点，复用订单信息</title>
+  <defs>
+    <style>
+      text {font:20px "Microsoft YaHei","PingFang SC",sans-serif;fill:#20334b;text-anchor:middle}
+      .node {font-size:22px;font-weight:700}
+      .hint {font-size:18px;fill:#465f78}
+      .edge {stroke:#536981;stroke-width:2.4;fill:none;marker-end:url(#arrow)}
+    </style>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3 0 6Z" fill="#536981"/></marker>
+  </defs>
+  <rect width="960" height="430" rx="18" fill="white"/>
+  <rect x="23" y="20" width="914" height="54" rx="12" fill="#f0f4f9"/>
+  <text x="480" y="55" class="node">星愿季退了一件商品，为什么扣了两笔积分？</text>
+  <g fill="#eaf3ff" stroke="#b5d2f5">
+    <rect x="28" y="183" width="155" height="62" rx="12"/>
+    <rect x="28" y="302" width="155" height="62" rx="12"/>
+    <rect x="279" y="231" width="218" height="86" rx="12"/>
+    <rect x="279" y="95" width="218" height="60" rx="12"/>
+  </g>
+  <text x="105" y="149" class="hint">并行查询</text>
+  <text x="105" y="222" class="node">查订单</text>
+  <text x="105" y="341" class="node">查活动规则</text>
+  <path class="edge" d="M183 214H230V274H275"/>
+  <path d="M183 333H230V274" fill="none" stroke="#536981" stroke-width="2.4"/>
+  <circle cx="230" cy="274" r="5" fill="#536981"/>
+  <text x="388" y="264" class="node">判断能否解释两笔</text>
+  <text x="388" y="296" class="hint">读取订单和已有规则</text>
+  <text x="388" y="133" class="node">补查缺少的规则</text>
+  <path class="edge" d="M311 231V159"/>
+  <path class="edge" d="M465 155V227"/>
+  <text x="243" y="174" class="hint">缺规则且</text>
+  <text x="243" y="198" class="hint">补查不足两次</text>
+  <text x="535" y="192" class="hint">再判断</text>
+  <rect x="747" y="154" width="185" height="80" rx="12" fill="#fff1d9"/>
+  <text x="839" y="187" class="node">人工审核</text>
+  <text x="839" y="216" class="hint">暂停等待处理</text>
+  <rect x="747" y="337" width="185" height="62" rx="12" fill="#def5eb"/>
+  <text x="839" y="376" class="node">答复用户</text>
+  <path class="edge" d="M497 254H577V194H743"/>
+  <path class="edge" d="M497 293H557V368H743"/>
+  <path class="edge" d="M839 234V333"/>
+  <text x="662" y="150" class="hint">有争议或补查两次</text>
+  <text x="662" y="175" class="hint">仍缺规则</text>
+  <text x="650" y="352" class="hint">规则齐全且无争议</text>
+  <text x="883" y="290" class="hint">已核实</text>
+</svg>

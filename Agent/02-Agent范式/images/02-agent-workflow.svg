@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="404" viewBox="0 0 960 404" role="img" aria-labelledby="title">
+  <title id="title">工作流固定收集和验证步骤，Agent 根据测试数据决定继续查时间</title>
+  <defs>
+    <style>
+      text {font:20px "Microsoft YaHei","PingFang SC",sans-serif;fill:#203b58;text-anchor:middle}
+      .head {font-size:22px;font-weight:700}
+      .label {fill:white;font-weight:700}
+      .edge {stroke:#536981;stroke-width:2.4;fill:none;marker-end:url(#arrow)}
+    </style>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3 0 6Z" fill="#536981"/></marker>
+  </defs>
+  <rect width="960" height="404" rx="18" fill="white"/>
+  <rect x="20" y="18" width="920" height="74" rx="12" fill="#edf4ff"/>
+  <rect x="20" y="132" width="920" height="139" rx="12" fill="#e6f6ef"/>
+  <rect x="20" y="311" width="920" height="74" rx="12" fill="#edf4ff"/>
+  <rect x="35" y="33" width="114" height="44" rx="10" fill="#235690"/>
+  <rect x="35" y="179" width="114" height="44" rx="10" fill="#14745c"/>
+  <rect x="35" y="326" width="114" height="44" rx="10" fill="#235690"/>
+  <text x="92" y="62" class="label">工作流</text>
+  <text x="92" y="208" class="label">Agent</text>
+  <text x="92" y="355" class="label">工作流</text>
+  <text x="285" y="62" class="head">收集日志和代码变更</text>
+  <text x="662" y="62">订单实付金额：预期 90 元，实际 100 元</text>
+  <path class="edge" d="M285 92V128"/>
+  <text x="285" y="171" class="head">查测试数据</text>
+  <text x="285" y="211">优惠券到期日写死了</text>
+  <text x="285" y="243">运行时过期了吗？</text>
+  <path class="edge" d="M402 201H450"/>
+  <text x="557" y="171" class="head">查测试时钟</text>
+  <text x="557" y="211">用的是系统时间</text>
+  <text x="557" y="243">运行时券已过期</text>
+  <path class="edge" d="M653 201H705"/>
+  <text x="813" y="171" class="head">生成补丁</text>
+  <text x="813" y="211">把测试时间固定在</text>
+  <text x="813" y="243">优惠券有效期内</text>
+  <path class="edge" d="M813 271V291H346V307"/>
+  <text x="346" y="355" class="head">保留原断言，重跑相关测试</text>
+  <path class="edge" d="M534 348H610"/>
+  <text x="768" y="355" class="head">人工审核补丁和测试结果</text>
+</svg>

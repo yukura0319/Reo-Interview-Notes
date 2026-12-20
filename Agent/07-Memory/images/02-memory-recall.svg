@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="318" viewBox="0 0 960 318" role="img" aria-labelledby="title">
+  <title id="title">会员导入时按当前接口版本选取规则，同一份 GBK 文件的处理方式不同</title>
+  <defs>
+    <style>
+      text {font:20px "Microsoft YaHei","PingFang SC",sans-serif;text-anchor:middle;fill:#203b58}
+      .head {font-size:22px;font-weight:700}
+      .edge {stroke:#536981;stroke-width:2.4;fill:none;marker-end:url(#arrow)}
+    </style>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3 0 6Z" fill="#536981"/></marker>
+  </defs>
+  <rect width="960" height="318" rx="18" fill="white"/>
+  <text x="480" y="42" class="head">同一份 GBK 编码的会员名单，导入前要转码吗？</text>
+  <rect x="22" y="130" width="201" height="106" rx="13" fill="#eaf3ff"/>
+  <text x="122" y="173" class="head">读取项目配置</text>
+  <text x="122" y="209">当前用哪个版本？</text>
+  <path class="edge" d="M223 183H263V117H321"/>
+  <path class="edge" d="M263 183V249H321"/>
+  <g fill="#f0f4f9">
+    <rect x="325" y="70" width="308" height="94" rx="13"/>
+    <rect x="325" y="202" width="308" height="94" rx="13"/>
+  </g>
+  <text x="479" y="108" class="head">会员导入 v1</text>
+  <text x="479" y="143">只接受 UTF-8</text>
+  <text x="479" y="240" class="head">会员导入 v2</text>
+  <text x="479" y="275">接受 UTF-8 和 GBK</text>
+  <path class="edge" d="M633 117H693"/>
+  <path class="edge" d="M633 249H693"/>
+  <rect x="697" y="80" width="240" height="74" rx="13" fill="#fff1d9"/>
+  <rect x="697" y="212" width="240" height="74" rx="13" fill="#def5eb"/>
+  <text x="817" y="125" class="head">先转成 UTF-8</text>
+  <text x="817" y="257" class="head">直接导入 GBK 文件</text>
+</svg>
