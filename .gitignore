@@ -1,1 +1,6 @@
 /.agents/skills/write-interview-notes/
+node_modules/
+site/content/
+site/.vitepress/cache/
+site/.vitepress/dist/
+.preview/
