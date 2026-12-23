@@ -12,8 +12,10 @@
 
 ### 仓库结构
 
-<img src="./.github/assets/folder.svg" width="16" height="16" alt=""> [`docs/`](./.agents/docs/) — 八股知识讲解
+<img src="./.github/assets/folder.svg" width="16" height="16" alt=""> [`docs/`](./.agents/docs/) — 按技术专题整理的知识讲解
 
-<img src="./.github/assets/folder.svg" width="16" height="16" alt=""> [`questions/`](./.agents/questions/) — 面试问题与核心得分点
+<img src="./.github/assets/folder.svg" width="16" height="16" alt=""> [`questions/`](./.agents/questions/) — 按 P0 核心问题、P1 进阶追问复习，每题附详细讲解
+
+从 [Redis P0 题库](./.agents/questions/Java/01-Redis/P0.md) 开始复习，或浏览 [Redis 讲解](./.agents/docs/Java/01-Redis/)。
 
 ---

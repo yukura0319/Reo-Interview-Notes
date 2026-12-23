@@ -55,7 +55,6 @@ aside .active,.tabs [aria-current] { background:var(--selected); color:var(--vp-
 .tabs { gap:3px; margin-bottom:22px; }
 .tabs a { padding:8px 20px; border-radius:30px; font-weight:600; color:#898d91; }
 .tabs [aria-disabled=true] { cursor:default; }
-.phase { margin:20px 0 18px; }
 .entry { min-height:60px; margin-bottom:20px; padding:12px 15px; border:var(--line); border-radius:10px; }
 .entry span { min-width:0; }
 .vp-doc { line-height:1.5; }
@@ -68,8 +67,7 @@ aside .active,.tabs [aria-current] { background:var(--selected); color:var(--vp-
 .vp-doc table { max-width:100%; }
 .vp-doc div[class*="language-"] { margin:18px 0; border-radius:12px; }
 .question { padding:15px; border:var(--line); border-radius:15px; margin-bottom:20px; }
-.question > p:first-child { margin:0; color:var(--muted); }
-.question > p:nth-child(2) { font-size:17px; margin:14px 0; }
+.vp-doc .question h4 { font-size:17px; margin:0 0 14px; line-height:1.5; }
 .question summary { display:flex; align-items:center; justify-content:space-between; cursor:pointer; color:var(--muted); padding-bottom:3px; }
 .question summary::-webkit-details-marker { display:none; }
 .vp-doc .question summary { margin:0; }

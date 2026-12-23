@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="340" viewBox="0 0 860 340" role="img" font-family="Microsoft YaHei, sans-serif" font-size="20" fill="#203b58" text-anchor="middle">
+<title>哨兵切换前后的写入和复制方向</title>
+<defs><marker id="tip" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#536981"/></marker></defs>
+<rect width="860" height="340" rx="16" fill="#f7f9fc"/>
+<text x="87" y="88">切换前</text><rect x="158" y="54" width="126" height="54" rx="10" fill="#dceaff"/><text x="221" y="88">客户端</text>
+<path d="M284 81h132" fill="none" stroke="#536981" stroke-width="2.5" marker-end="url(#tip)"/>
+<text x="350" y="66">写入</text><rect x="420" y="54" width="142" height="54" rx="10" fill="#cdeee5"/><text x="491" y="88">主节点 A</text>
+<path d="M562 81H611V48H681" fill="none" stroke="#536981" stroke-width="2.5" marker-end="url(#tip)"/>
+<path d="M611 81V115H681" fill="none" stroke="#536981" stroke-width="2.5" marker-end="url(#tip)"/>
+<text x="618" y="29">复制</text><rect x="685" y="21" width="155" height="54" rx="10" fill="#dceaff"/><text x="762.5" y="55">从节点 B</text>
+<rect x="685" y="88" width="155" height="54" rx="10" fill="#dceaff"/><text x="762.5" y="122">从节点 C</text>
+<text x="87" y="248">切换后</text><rect x="158" y="214" width="126" height="54" rx="10" fill="#dceaff"/><text x="221" y="248">客户端</text>
+<path d="M284 241h132" fill="none" stroke="#536981" stroke-width="2.5" marker-end="url(#tip)"/>
+<text x="350" y="226">写入</text><rect x="420" y="214" width="142" height="54" rx="10" fill="#cdeee5"/><text x="491" y="248">主节点 B</text>
+<path d="M562 241H611V208H681" fill="none" stroke="#536981" stroke-width="2.5" marker-end="url(#tip)"/>
+<path d="M611 241V275H681" fill="none" stroke="#536981" stroke-width="2.5" marker-end="url(#tip)"/>
+<text x="618" y="189">复制</text><rect x="685" y="181" width="155" height="54" rx="10" fill="#dceaff"/><text x="762.5" y="215">从节点 A</text>
+<rect x="685" y="248" width="155" height="54" rx="10" fill="#dceaff"/><text x="762.5" y="282">从节点 C</text>
+<text x="415" y="167">哨兵将 B 提升为主节点，客户端重新查询主节点地址</text><text x="430" y="320">A 恢复后也改为复制 B</text>
+</svg>

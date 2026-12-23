@@ -22,7 +22,7 @@ for (const mode of modes) {
   const files = fs.readdirSync(root, {recursive:true}).filter(f => f.endsWith('.md')).sort(compare)
   for (const file of files) {
     const [group, folder, ...parts] = file.split(path.sep)
-    if (!parts.length || !number(folder)) throw Error('需要编号专题目录 ' + file)
+    if (parts.length !== 1 || !number(folder)) throw Error('文章应直接放在编号专题目录下 ' + file)
     const key = group + '/' + number(folder)
     let topic = topics.find(t => t.key === key)
     if (!topic) {
@@ -33,14 +33,14 @@ for (const mode of modes) {
     const raw = fs.readFileSync(full,'utf8').replace(/^\uFEFF/,'').replace(/\r\n/g,'\n').trim()
     if (!raw) continue
     const stem = path.basename(file,'.md')
-    const id = number(stem)
+    const id = mode === 'questions' ? stem.match(/^P[01]$/)?.[0] : number(stem)
     if (!id || topic[mode].some(a => a.id === id)) throw Error('文章编号缺失或重复 ' + file)
-    const title = raw.match(/^# (.+)/)?.[1]?.trim() || label(stem)
+    const name = raw.match(/^# (.+)/)?.[1]?.trim() || label(stem)
+    const title = mode === 'questions' ? id + ' · ' + name : name
     const body = raw.replace(/^# .+\n?/,'').trim()
     if (!body && mode === 'questions') continue
-    const priority = mode === 'docs' ? parts.find(p => /^p\d+$/i.test(p))?.toUpperCase() : undefined
     const url = key + '/' + mode + '/' + id
-    topic[mode].push({id, title, url, priority})
+    topic[mode].push({id, title, url})
     articles.push({topic, mode, id, title, url, body, stem, full})
     search.push({url, title, topic:topic.name, mode, text:body})
   }
@@ -53,18 +53,20 @@ function outsideCode(md, transform) {
 }
 
 function questions(article, body) {
-  const sections = outsideCode(body, s => s.replace(/^## /gm,'\0')).split('\0')
-  const intro = sections.shift().trim()
-  if (!sections.length) sections.push(article.title + '\n' + intro)
-  else if (intro) throw Error('题目前有未归属的内容 ' + article.full)
-  return sections.map((section,i) => {
+  const sections = outsideCode(body, s => s.replace(/^#### /gm,'\0')).split('\0')
+  if (sections.shift().trim() || !sections.length) throw Error('请用四级标题分隔题目 ' + article.full)
+  return sections.map(section => {
     const [heading,...lines] = section.trim().split('\n')
-    const explicit = heading.match(/^([\w-]+-\d+-\d+)(?:\s+|[：:]\s*)/)
-    const code = explicit?.[1] || [article.topic.name.toUpperCase(),article.id,String(i+1).padStart(2,'0')].join('-')
-    const prompt = heading.slice(explicit?.[0].length || 0).replace(/^\d+[、.]\s*/, '') || article.title
-    const answer = lines.join('\n').trim().replace(/^(?:###\s*)?(?:\*\*)?核心得分点(?:\*\*)?[：:]?\s*/, '')
-    return ['<section class="question">','',code,'','**'+prompt+'**','',
-      '<details><summary>核心得分点</summary>','',answer,'','</details>','</section>'].join('\n')
+    const answer = lines.join('\n').trim()
+    let linked = false
+    outsideCode(answer, s => {
+      linked ||= /\]\(\/[^)]+\/docs\/\d+\.md(?:#[^)]*)?\)/.test(s)
+      return s
+    })
+    if (!linked)
+      throw Error('缺少讲解链接 ' + article.full + ' ' + heading)
+    return ['<section class="question">','','#### '+heading,'',
+      '<details><summary>查看回答</summary>','',answer,'','</details>','</section>'].join('\n')
   }).join('\n\n')
 }
 
@@ -73,7 +75,6 @@ write('index.md', '---\ntitle: 面试知识库\n---\n')
 topics.sort((a,b) => compare(a.key,b.key))
 topics.sort((a,b) => Number(b.key.startsWith('Java/')) - Number(a.key.startsWith('Java/')))
 for (const topic of topics) {
-  topic.docs.sort((a,b) => compare(a.priority || '', b.priority || '') || compare(a.id,b.id))
   for (const mode of modes) if (topic[mode].length)
     write(topic.key+'/'+mode+'.md', '---\ntitle: '+JSON.stringify(topic.name)+'\n---\n')
 }
@@ -82,7 +83,7 @@ for (const a of articles) {
     if (/^https?:/.test(file)) return match
     const resolved = path.resolve(path.dirname(a.full), file)
     const target = articles.find(b => path.resolve(b.full) === resolved)
-      || articles.find(b => b.mode === 'docs' && label(b.stem) === label(path.basename(file,'.md')))
+    if (!target && a.mode === 'questions') throw Error('讲解路径无效 ' + file)
     return target ? '](/'+target.url+'.md'+hash+')' : match
   }).replace(/\]\((?:\.\/)?(images\/[^)]+)\)/g, (_,file) => {
     // Use the same public asset for the inline image and its full-size link.

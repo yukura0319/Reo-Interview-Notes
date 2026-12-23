@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="340" viewBox="0 0 860 340" role="img" font-family="Microsoft YaHei, sans-serif" font-size="20" fill="#203b58" text-anchor="middle">
+<title>网络等待与主线程阻塞</title>
+<defs><marker id="tip" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#536981"/></marker></defs>
+<rect width="860" height="340" rx="16" fill="#f7f9fc"/>
+<text x="430" y="39">A 还没发完命令，B 可以先执行</text><rect x="33" y="67" width="195" height="54" rx="10" fill="#dceaff"/><text x="130.5" y="101">A 收到半条命令</text>
+<path d="M228 94H314" fill="none" stroke="#536981" stroke-width="2.5" marker-end="url(#tip)"/>
+<rect x="318" y="67" width="210" height="54" rx="10" fill="#cdeee5"/><text x="423" y="101">执行 B 的 GET</text>
+<path d="M528 94H601" fill="none" stroke="#536981" stroke-width="2.5" marker-end="url(#tip)"/>
+<rect x="605" y="67" width="222" height="54" rx="10" fill="#dceaff"/><text x="716" y="101">A 收齐后再执行</text>
+<text x="430" y="182">A 正在执行慢命令，B 只能等</text><rect x="33" y="208" width="495" height="54" rx="10" fill="#ffe2c9"/><text x="280.5" y="242">执行 A 的 KEYS，遍历整个键空间</text>
+<path d="M528 235H601" fill="none" stroke="#536981" stroke-width="2.5" marker-end="url(#tip)"/>
+<rect x="605" y="208" width="222" height="54" rx="10" fill="#cdeee5"/><text x="716" y="242">执行 B 的 GET</text>
+<path d="M198 264v22H528v-22" stroke="#9b531b" stroke-width="2" fill="none"/><text x="363" y="317">B 的请求已到达，等待主线程</text>
+</svg>

@@ -27,14 +27,10 @@ function directory(t, preferred = 'docs') {
   return link(t.key+'/'+available)
 }
 function switchTo(target) {
-  if (!article.value) return topic.value[target].length ? directory(topic.value,target) : undefined
-  const pair = topic.value[target].find(a => a.id === article.value.id)
-  return pair && link(pair.url)
+  if (article.value && target === mode.value) return link(article.value.url)
+  return topic.value[target].length ? directory(topic.value,target) : undefined
 }
-function stage(priority) {
-  const n = Number(priority.slice(1))+1
-  return '第'+('一二三四五六七八九十'[n-1] || n)+'阶段 · '+priority
-}
+const entryTitle = item => mode.value === 'docs' ? item.id+' '+item.title : item.title
 
 const dialog = ref()
 const query = ref('')
@@ -98,16 +94,13 @@ const results = computed(() => {
           :aria-disabled="!switchTo(target)" :aria-current="target===mode ? 'page' : undefined">{{ name }}</a>
       </nav>
       <template v-if="!article">
-        <template v-for="(item,i) in list" :key="item.url">
-          <p v-if="item.priority && list[i-1]?.priority !== item.priority" class="phase muted">{{ stage(item.priority) }}</p>
-          <a :href="link(item.url)" class="row entry"><FileText/><span>{{ item.id }} {{ item.title }}</span><ChevronRight/></a>
-        </template>
+        <a v-for="item in list" :key="item.url" :href="link(item.url)" class="row entry"><FileText/><span>{{ entryTitle(item) }}</span><ChevronRight/></a>
       </template>
       <template v-else>
         <Content class="vp-doc" />
         <a v-if="mode==='docs' && switchTo('questions')" class="related" :href="switchTo('questions')">对应面试题库<ArrowRight/></a>
         <a v-if="next" class="next" :href="link(next.url)">
-          <span class="muted">下一篇<ArrowRight/></span>{{ next.id }} {{ next.title }}
+          <span class="muted">下一篇<ArrowRight/></span>{{ entryTitle(next) }}
         </a>
       </template>
     </main>
