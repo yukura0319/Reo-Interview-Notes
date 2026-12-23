@@ -9,7 +9,7 @@
   --selected: #f2f3f4;
   --muted: var(--vp-c-text-2);
   --line: 1px solid var(--vp-c-divider);
-  --width: 880px;
+  --width: 1440px;
 }
 .dark {
   --vp-c-text-1: #eff1f3;
@@ -87,6 +87,57 @@ dialog small { display:block; color:var(--muted); }
 @media (hover:hover) {
   aside a:hover,.tabs a[href]:hover,.entry:hover,.related:hover,dialog a:hover { background:var(--soft); color:var(--vp-c-text-1); }
   .bar :is(a,button):hover,.home .row:hover,.back:hover,.next:hover { color:var(--icon); }
+}
+.outline { display:none; }
+@media (min-width:760px) {
+  .bar,.shell,.home { width:90%; }
+  .bar { height:72px; padding:0; }
+  .brand { padding-left:0; }
+  .home {
+    max-width:1200px;
+    padding:44px 0;
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    column-gap:clamp(32px,5vw,64px);
+  }
+  .home > :not(section) { grid-column:1/-1; }
+  .home .field { margin:26px 0 30px; }
+  .home section + section { border:0; padding:0; margin:0; }
+  .home section { padding-bottom:24px; }
+  .home h2 { padding-bottom:12px; border-bottom:var(--line); margin-bottom:6px; }
+  .home .row { min-height:50px; }
+  .shell {
+    --rail:clamp(180px,18vw,252px);
+    grid-template-columns:var(--rail) minmax(0,1fr);
+    gap:clamp(24px,3vw,48px);
+    padding:0;
+  }
+  aside,.outline {
+    position:sticky;
+    top:24px;
+    align-self:start;
+    min-height:0;
+    max-height:calc(100dvh - 48px);
+    overflow:auto;
+    scrollbar-width:thin;
+    padding:6px 16px 12px 0;
+  }
+  aside a { margin:9px 0; }
+  aside nav + nav { margin-top:20px; }
+  .shell main { padding-top:6px; }
+  .shell h1 { margin:18px 0 16px; }
+  .crumb { margin-top:18px; }
+  .entry { min-height:56px; margin-bottom:14px; }
+  .vp-doc :is(h2,h3) { scroll-margin-top:24px; }
+}
+@media (min-width:1120px) {
+  .reading { grid-template-columns:var(--rail) minmax(0,960px) clamp(194px,16vw,244px); }
+  .outline { display:block; border-left:var(--line); padding:6px 0 6px 18px; font-size:14px; }
+  .outline strong { display:block; margin-bottom:12px; font-size:15px; }
+  .outline a { display:block; padding:6px 0; color:var(--muted); overflow-wrap:anywhere; }
+  .outline .nested { padding-left:14px; }
+  .outline a:hover,.outline [aria-current] { color:var(--vp-c-brand-1); }
+  .outline [aria-current] { font-weight:600; }
 }
 @media (max-width:759px) {
   aside { display:none; }

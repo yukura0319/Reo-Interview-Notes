@@ -1,6 +1,7 @@
 <script setup>
 import { computed, ref } from 'vue'
 import { useData, withBase } from 'vitepress'
+import Outline from './Outline.vue'
 import { BookOpen, Search, Moon, Sun, Github, FolderClosed, ChevronRight, ChevronLeft, FileText, ArrowRight, X } from 'lucide-vue-next'
 
 const { page, theme, isDark } = useData()
@@ -18,6 +19,7 @@ const topic = computed(() => theme.value.topics.find(t => path.value.startsWith(
 const mode = computed(() => path.value.split('/')[2])
 const list = computed(() => topic.value?.[mode.value] || [])
 const article = computed(() => list.value.find(a => a.url === path.value))
+const hasOutline = computed(() => article.value && mode.value === 'docs' && page.value.headers.length > 0)
 const next = computed(() => list.value[list.value.indexOf(article.value)+1])
 const link = url => withBase('/'+url+'.html')
 function directory(t, preferred = 'docs') {
@@ -80,7 +82,7 @@ const results = computed(() => {
     </section>
   </main>
 
-  <div v-else-if="topic" class="shell">
+  <div v-else-if="topic" class="shell" :class="{ reading: hasOutline }">
     <aside>
       <nav v-for="[group, items] in groups" :key="group">
         <strong>{{ group }}</strong>
@@ -109,6 +111,7 @@ const results = computed(() => {
         </a>
       </template>
     </main>
+    <Outline v-if="hasOutline" :key="path" :headers="page.headers" />
   </div>
   <main v-else class="home"><a :href="withBase('/')">返回首页</a><h1>404</h1></main>
 </template>

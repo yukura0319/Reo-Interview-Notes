@@ -9,9 +9,11 @@ export default defineConfig({
   title: 'Interview Notes',
   base: '/' + repository.split('/')[1] + '/',
   srcDir: 'content',
+  scrollOffset: 24,
   appearance: { initialValue: 'light' },
   themeConfig: { topics, github: 'https://github.com/'+repository },
   markdown: {
+    headers: true,
     image: { lazyLoading: true },
     // Keep links to numbered headings compatible with the original GitHub notes.
     anchor: { slugify: text => text.trim().toLowerCase().replace(/[^\p{L}\p{N}\s_-]/gu, '').replace(/\s+/g, '-') },
