@@ -30,7 +30,7 @@ function switchTo(target) {
   if (article.value && target === mode.value) return link(article.value.url)
   return topic.value[target].length ? directory(topic.value,target) : undefined
 }
-const entryTitle = item => mode.value === 'docs' ? item.id+' '+item.title : item.title
+const entryTitle = item => mode.value === 'docs' ? item.id+' '+item.title : item.id
 
 const dialog = ref()
 const query = ref('')
