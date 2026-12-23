@@ -1,7 +1,7 @@
 import { defineConfig } from 'vitepress'
 import topics from '../content/topics.json' with { type: 'json' }
 
-const repository = process.env.GITHUB_REPOSITORY || 'yukura0319/Reo-Java-Backend-Notes'
+const repository = process.env.GITHUB_REPOSITORY || 'yukura0319/Reo-Interview-Notes'
 const icon = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#688f87" stroke-width="2" stroke-linejoin="round"><path d="M12 6Q7 3 2 4v15q5-1 10 2 5-3 10-2V4q-5-1-10 2v15"/></svg>'
 export default defineConfig({
   head: [['link', { rel: 'icon', href: 'data:image/svg+xml,' + encodeURIComponent(icon) }]],
