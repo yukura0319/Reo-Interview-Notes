@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="116" height="34" viewBox="0 0 116 34">
+  <rect width="116" height="34" rx="7" fill="#527e72"/>
+  <text x="15" y="23" fill="white" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600">在线阅读</text>
+  <path d="M87 22 97 12m-8 0h8v8" fill="none" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
