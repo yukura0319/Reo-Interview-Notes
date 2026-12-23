@@ -12,6 +12,6 @@
 
 ### 仓库结构
 
-<img src="./.github/assets/folder.svg" width="16" height="16" alt=""> [`docs/`](./.agents/docs/) — 按技术专题整理的知识讲解
+<img src="./.github/assets/folder.svg" width="16" height="16" alt=""> [`docs/`](./.agents/docs/) — 知识讲解
 
 <img src="./.github/assets/folder.svg" width="16" height="16" alt=""> [`questions/`](./.agents/questions/) — 面试问题
