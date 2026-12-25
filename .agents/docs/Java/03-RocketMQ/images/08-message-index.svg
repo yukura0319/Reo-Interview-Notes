@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 354" width="820" height="354" font-family="Microsoft YaHei, sans-serif" text-anchor="middle" fill="#183453">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path fill="#297363" d="M0 0L8 4 0 8Z"/></marker></defs>
+<rect width="820" height="354" fill="#f8fafc" rx="16"/>
+<g fill="#eaf2ff" stroke="#92b6e7"><rect x="24" y="20" width="370" height="112" rx="12"/><rect x="426" y="20" width="370" height="112" rx="12"/></g>
+<g font-size="17"><text x="209" y="50">按队列消费 · Q2 位点 101</text><text x="611" y="50">按业务键查找 · order-42</text>
+<g font-weight="bold" font-size="20" fill="#1856a8"><text x="209" y="82">ConsumeQueue</text><text x="611" y="82">IndexFile</text></g>
+<text x="209" y="111">偏移 8200，长度 300</text><text x="611" y="111">候选偏移 8200</text></g>
+<g stroke="#297363" stroke-width="2.5" fill="none" marker-end="url(#arrow)"><path d="M209 132V169H598V221"/><path d="M687 132V221"/></g>
+<text x="27" y="206" text-anchor="start" font-size="18" font-weight="bold">CommitLog · 按写入顺序追加 →</text>
+<g stroke="#bdccdd" fill="#fff"><rect x="24" y="228" width="240" height="100" rx="9"/><rect x="270" y="228" width="218" height="100" rx="9"/><rect x="494" y="228" width="302" height="100" rx="9" stroke="#297363" fill="#ddf5ee"/></g>
+<g font-size="18"><text x="144" y="270">订单 41 支付</text><text x="144" y="301">Q2 位点 100</text><text x="379" y="270">库存变动</text><text x="379" y="301">其他队列</text>
+<g fill="#12594f"><text x="645" y="270" font-weight="bold">订单 42 支付 · Q2 位点 101</text><text x="645" y="301">偏移 8200，长度 300 字节</text></g></g></svg>
