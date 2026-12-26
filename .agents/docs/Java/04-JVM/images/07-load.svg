@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="342" viewBox="0 0 720 342" role="img" font-family="Microsoft YaHei, PingFang SC, sans-serif" text-anchor="middle">
+<title>双亲委派查找业务类</title>
+<defs><marker id="tip" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3 0 6Z" fill="#506782"/></marker></defs>
+<rect width="720" height="342" rx="16" fill="#f7f9fc"/>
+<rect x="242" y="26" width="236" height="48" rx="9" fill="#e5efff" stroke="#6394d2"/>
+<text x="360" y="57" font-size="19" fill="#193754">启动类加载器</text>
+<rect x="242" y="129" width="236" height="48" rx="9" fill="#e5efff" stroke="#6394d2"/>
+<text x="360" y="160" font-size="19" fill="#193754">平台类加载器</text>
+<rect x="242" y="232" width="236" height="48" rx="9" fill="#def6ed" stroke="#36a086"/>
+<text x="360" y="263" font-size="19" fill="#193754">应用类加载器</text>
+<path d="M295 129 V78" stroke="#506782" stroke-width="2.5" fill="none" marker-end="url(#tip)"/>
+<path d="M425 74 V125" stroke="#506782" stroke-width="2.5" fill="none" marker-end="url(#tip)"/>
+<text x="212" y="109" font-size="17" fill="#193754">向上委托</text>
+<text x="523" y="109" font-size="17" fill="#193754">上层未找到</text>
+<path d="M295 232 V181" stroke="#506782" stroke-width="2.5" fill="none" marker-end="url(#tip)"/>
+<path d="M425 177 V228" stroke="#506782" stroke-width="2.5" fill="none" marker-end="url(#tip)"/>
+<text x="212" y="212" font-size="17" fill="#193754">向上委托</text>
+<text x="523" y="212" font-size="17" fill="#193754">上层未找到</text>
+<text x="360" y="319" font-size="18" fill="#193754">应用类加载器在 classpath 找到并定义 Order</text>
+</svg>

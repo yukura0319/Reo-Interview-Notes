@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="273" viewBox="0 0 780 273" font-family="Microsoft YaHei, PingFang SC, sans-serif" text-anchor="middle" role="img">
+<title>进程调度算法</title>
+<defs><marker id="tip" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3 0 6Z" fill="#506782"/></marker></defs>
+<rect width="780" height="273" rx="14" fill="#f6f9fc"/>
+<text x="88" y="61" fill="#203b58" font-size="19">先来先服务</text>
+<rect x="181.5" y="32" width="445" height="46" rx="9" fill="#e5efff" stroke="#7c9ed5"/>
+<text x="404" y="61" fill="#203b58" font-size="18">A</text>
+<rect x="629.5" y="32" width="109" height="46" rx="9" fill="#ddf6ed" stroke="#39a287"/>
+<text x="684" y="61" fill="#203b58" font-size="18">B</text>
+<text x="88" y="133" fill="#203b58" font-size="19">短作业优先</text>
+<rect x="181.5" y="104" width="109" height="46" rx="9" fill="#ddf6ed" stroke="#39a287"/>
+<text x="236" y="133" fill="#203b58" font-size="18">B</text>
+<rect x="293.5" y="104" width="445" height="46" rx="9" fill="#e5efff" stroke="#7c9ed5"/>
+<text x="516" y="133" fill="#203b58" font-size="18">A</text>
+<text x="88" y="205" fill="#203b58" font-size="19">轮转 2 毫秒</text>
+<rect x="181.5" y="176" width="109" height="46" rx="9" fill="#e5efff" stroke="#7c9ed5"/>
+<text x="236" y="205" fill="#203b58" font-size="18">A</text>
+<rect x="293.5" y="176" width="109" height="46" rx="9" fill="#ddf6ed" stroke="#39a287"/>
+<text x="348" y="205" fill="#203b58" font-size="18">B</text>
+<rect x="405.5" y="176" width="333" height="46" rx="9" fill="#e5efff" stroke="#7c9ed5"/>
+<text x="572" y="205" fill="#203b58" font-size="18">A</text>
+<text x="180" y="251" fill="#203b58" font-size="15">0 ms</text>
+<text x="292" y="251" fill="#203b58" font-size="15">2 ms</text>
+<text x="404" y="251" fill="#203b58" font-size="15">4 ms</text>
+<text x="516" y="251" fill="#203b58" font-size="15">6 ms</text>
+<text x="628" y="251" fill="#203b58" font-size="15">8 ms</text>
+<text x="740" y="251" fill="#203b58" font-size="15">10 ms</text>
+</svg>

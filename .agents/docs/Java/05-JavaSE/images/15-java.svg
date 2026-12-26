@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="238" viewBox="0 0 780 238" font-family="Microsoft YaHei, PingFang SC, sans-serif" text-anchor="middle" role="img">
+<title>BIO、NIO与AIO</title>
+<defs><marker id="tip" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3 0 6Z" fill="#506782"/></marker></defs>
+<rect width="780" height="238" rx="14" fill="#f6f9fc"/>
+<text x="89" y="54" fill="#203b58" font-size="19">BIO</text>
+<rect x="189" y="25" width="230" height="46" rx="9" fill="#e5efff" stroke="#7c9ed5"/>
+<text x="304" y="54" fill="#203b58" font-size="16">调用阻塞 read</text>
+<path d="M419 48L495 48" fill="none" stroke="#506782" stroke-width="2.4" marker-end="url(#tip)"/>
+<rect x="500" y="25" width="254" height="46" rx="9" fill="#ddf6ed" stroke="#39a287"/>
+<text x="627" y="54" fill="#203b58" font-size="16">返回已读取的字节数</text>
+<text x="89" y="126" fill="#203b58" font-size="19">非阻塞 NIO</text>
+<rect x="189" y="97" width="230" height="46" rx="9" fill="#e5efff" stroke="#7c9ed5"/>
+<text x="304" y="126" fill="#203b58" font-size="16">Selector 等待就绪</text>
+<path d="M419 120L495 120" fill="none" stroke="#506782" stroke-width="2.4" marker-end="url(#tip)"/>
+<rect x="500" y="97" width="254" height="46" rx="9" fill="#ddf6ed" stroke="#39a287"/>
+<text x="627" y="126" fill="#203b58" font-size="16">调用方再执行 read</text>
+<text x="89" y="198" fill="#203b58" font-size="19">AIO</text>
+<rect x="189" y="169" width="230" height="46" rx="9" fill="#e5efff" stroke="#7c9ed5"/>
+<text x="304" y="198" fill="#203b58" font-size="18">提交异步读取</text>
+<path d="M419 192L495 192" fill="none" stroke="#506782" stroke-width="2.4" marker-end="url(#tip)"/>
+<rect x="500" y="169" width="254" height="46" rx="9" fill="#ddf6ed" stroke="#39a287"/>
+<text x="627" y="198" fill="#203b58" font-size="18">完成后取得结果</text>
+</svg>

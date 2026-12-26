@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="120" viewBox="0 0 780 120" font-family="Microsoft YaHei, PingFang SC, sans-serif" text-anchor="middle" role="img">
+<title>SpringBoot优雅停机</title>
+<defs><marker id="tip" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3 0 6Z" fill="#506782"/></marker></defs>
+<rect width="780" height="120" rx="14" fill="#f6f9fc"/>
+<rect x="13" y="37" width="172" height="46" rx="9" fill="#e5efff" stroke="#7c9ed5"/>
+<text x="99" y="66" fill="#203b58" font-size="18">摘除流量</text>
+<path d="M185 60L203 60" fill="none" stroke="#506782" stroke-width="2.4" marker-end="url(#tip)"/>
+<rect x="207" y="37" width="172" height="46" rx="9" fill="#e5efff" stroke="#7c9ed5"/>
+<text x="293" y="66" fill="#203b58" font-size="18">收到终止信号</text>
+<path d="M379 60L397 60" fill="none" stroke="#506782" stroke-width="2.4" marker-end="url(#tip)"/>
+<rect x="401" y="37" width="172" height="46" rx="9" fill="#fff0dc" stroke="#df9247"/>
+<text x="487" y="66" fill="#203b58" font-size="18">等待在途请求</text>
+<path d="M573 60L591 60" fill="none" stroke="#506782" stroke-width="2.4" marker-end="url(#tip)"/>
+<rect x="595" y="37" width="172" height="46" rx="9" fill="#ddf6ed" stroke="#39a287"/>
+<text x="681" y="66" fill="#203b58" font-size="18">释放资源</text>
+</svg>

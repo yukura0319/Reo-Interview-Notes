@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="510" viewBox="0 0 780 510" font-family="Microsoft YaHei, PingFang SC, sans-serif" text-anchor="middle" role="img">
+<title>TCP三次握手与四次挥手</title>
+<defs><marker id="tip" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3 0 6Z" fill="#506782"/></marker></defs>
+<rect width="780" height="510" rx="14" fill="#f6f9fc"/>
+<text x="130" y="36" fill="#203b58" font-size="19">客户端</text>
+<text x="650" y="36" fill="#203b58" font-size="19">服务端</text>
+<path d="M130 52V466M650 52V466" stroke="#8fa7be" stroke-dasharray="4 4"/>
+<text x="390" y="75" fill="#203b58" font-size="19">SYN　seq = 100</text>
+<path d="M130 88L650 88" fill="none" stroke="#506782" stroke-width="2.4" marker-end="url(#tip)"/>
+<text x="390" y="128" fill="#203b58" font-size="19">SYN + ACK　seq = 500，ack = 101</text>
+<path d="M650 141L130 141" fill="none" stroke="#506782" stroke-width="2.4" marker-end="url(#tip)"/>
+<text x="390" y="181" fill="#203b58" font-size="19">ACK　ack = 501</text>
+<path d="M130 194L650 194" fill="none" stroke="#506782" stroke-width="2.4" marker-end="url(#tip)"/>
+<text x="390" y="279" fill="#203b58" font-size="19">FIN + ACK　seq = 101，ack = 501</text>
+<path d="M130 292L650 292" fill="none" stroke="#506782" stroke-width="2.4" marker-end="url(#tip)"/>
+<text x="390" y="332" fill="#203b58" font-size="19">ACK　ack = 102</text>
+<path d="M650 345L130 345" fill="none" stroke="#506782" stroke-width="2.4" marker-end="url(#tip)"/>
+<text x="390" y="385" fill="#203b58" font-size="19">FIN + ACK　seq = 501，ack = 102</text>
+<path d="M650 398L130 398" fill="none" stroke="#506782" stroke-width="2.4" marker-end="url(#tip)"/>
+<text x="390" y="438" fill="#203b58" font-size="19">ACK　ack = 502</text>
+<path d="M130 451L650 451" fill="none" stroke="#506782" stroke-width="2.4" marker-end="url(#tip)"/>
+<text x="390" y="240" fill="#9b541e" font-size="18">双方没有传数据，客户端发起关闭</text>
+<text x="130" y="488" fill="#203b58" font-size="19">TIME_WAIT</text>
+<text x="650" y="488" fill="#203b58" font-size="19">CLOSED</text>
+</svg>

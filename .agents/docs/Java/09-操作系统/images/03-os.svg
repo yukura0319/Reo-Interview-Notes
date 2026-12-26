@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="210" viewBox="0 0 780 210" font-family="Microsoft YaHei, PingFang SC, sans-serif" text-anchor="middle" role="img">
+<title>死锁</title>
+<defs><marker id="tip" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3 0 6Z" fill="#506782"/></marker></defs>
+<rect width="780" height="210" rx="14" fill="#f6f9fc"/>
+<rect x="47.5" y="32" width="165" height="46" rx="9" fill="#e5efff" stroke="#7c9ed5"/>
+<text x="130" y="61" fill="#203b58" font-size="18">甲持有锁 1</text>
+<rect x="567.5" y="32" width="165" height="46" rx="9" fill="#e5efff" stroke="#7c9ed5"/>
+<text x="650" y="61" fill="#203b58" font-size="18">乙持有锁 2</text>
+<rect x="47.5" y="132" width="165" height="46" rx="9" fill="#fff0dc" stroke="#df9247"/>
+<text x="130" y="161" fill="#203b58" font-size="18">等待锁 2</text>
+<rect x="567.5" y="132" width="165" height="46" rx="9" fill="#fff0dc" stroke="#df9247"/>
+<text x="650" y="161" fill="#203b58" font-size="18">等待锁 1</text>
+<path d="M130 78L130 129" fill="none" stroke="#506782" stroke-width="2.4" marker-end="url(#tip)"/>
+<path d="M650 78L650 129" fill="none" stroke="#506782" stroke-width="2.4" marker-end="url(#tip)"/>
+<path d="M213 155L563 55" fill="none" stroke="#506782" stroke-width="2.4" marker-end="url(#tip)"/>
+<path d="M567 155L217 55" fill="none" stroke="#506782" stroke-width="2.4" marker-end="url(#tip)"/>
+<text x="390" y="180" fill="#203b58" font-size="19">各自需要对方持有的锁</text>
+</svg>

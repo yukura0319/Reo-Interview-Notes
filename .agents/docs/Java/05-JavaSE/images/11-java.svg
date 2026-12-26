@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="210" viewBox="0 0 780 210" font-family="Microsoft YaHei, PingFang SC, sans-serif" text-anchor="middle" role="img">
+<title>深拷贝与浅拷贝</title>
+<defs><marker id="tip" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3 0 6Z" fill="#506782"/></marker></defs>
+<rect width="780" height="210" rx="14" fill="#f6f9fc"/>
+<rect x="17" y="31" width="260" height="46" rx="9" fill="#e5efff" stroke="#7c9ed5"/>
+<text x="147" y="60" fill="#203b58" font-size="16">原列表的第一个元素</text>
+<rect x="17" y="132" width="260" height="46" rx="9" fill="#e5efff" stroke="#7c9ed5"/>
+<text x="147" y="161" fill="#203b58" font-size="18">副本的第一个元素</text>
+<rect x="453" y="82" width="260" height="46" rx="9" fill="#ddf6ed" stroke="#39a287"/>
+<text x="583" y="111" fill="#203b58" font-size="18">同一个订单对象</text>
+<path d="M277 54L450 88" fill="none" stroke="#506782" stroke-width="2.4" marker-end="url(#tip)"/>
+<path d="M277 155L450 123" fill="none" stroke="#506782" stroke-width="2.4" marker-end="url(#tip)"/>
+</svg>

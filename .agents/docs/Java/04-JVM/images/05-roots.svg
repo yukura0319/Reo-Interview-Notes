@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="242" viewBox="0 0 720 242" role="img" font-family="Microsoft YaHei, PingFang SC, sans-serif" text-anchor="middle">
+<title>循环引用与可达性</title>
+<defs><marker id="tip" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3 0 6Z" fill="#506782"/></marker></defs>
+<rect width="720" height="242" rx="16" fill="#f7f9fc"/>
+<text x="360" y="38" font-size="19" fill="#193754">移除条目前，缓存还保留着订单</text>
+<rect x="24" y="53" width="108" height="48" rx="9" fill="#e5efff" stroke="#6394d2"/>
+<text x="78" y="84" font-size="19" fill="#193754">根</text>
+<rect x="185" y="53" width="150" height="48" rx="9" fill="#e5efff" stroke="#6394d2"/>
+<text x="260" y="84" font-size="19" fill="#193754">静态缓存</text>
+<rect x="404" y="53" width="106" height="48" rx="9" fill="#def6ed" stroke="#36a086"/>
+<text x="457" y="84" font-size="19" fill="#193754">订单</text>
+<rect x="590" y="53" width="106" height="48" rx="9" fill="#def6ed" stroke="#36a086"/>
+<text x="643" y="84" font-size="19" fill="#193754">明细</text>
+<path d="M132 77 H181" stroke="#506782" stroke-width="2.5" fill="none" marker-end="url(#tip)"/>
+<path d="M335 77 H401" stroke="#506782" stroke-width="2.5" fill="none" marker-end="url(#tip)"/>
+<path d="M510 68 H587" stroke="#506782" stroke-width="2.5" fill="none" marker-end="url(#tip)"/>
+<path d="M590 86 H513" stroke="#506782" stroke-width="2.5" fill="none" marker-end="url(#tip)"/>
+<text x="360" y="153" font-size="19" fill="#193754">移除条目后，循环仍在，但根已经找不到订单</text>
+<rect x="24" y="168" width="108" height="48" rx="9" fill="#e5efff" stroke="#6394d2"/>
+<text x="78" y="199" font-size="19" fill="#193754">根</text>
+<rect x="185" y="168" width="150" height="48" rx="9" fill="#e5efff" stroke="#6394d2"/>
+<text x="260" y="199" font-size="19" fill="#193754">静态缓存</text>
+<rect x="404" y="168" width="106" height="48" rx="9" fill="#edf1f5" stroke="#a9b6c5"/>
+<text x="457" y="199" font-size="19" fill="#193754">订单</text>
+<rect x="590" y="168" width="106" height="48" rx="9" fill="#edf1f5" stroke="#a9b6c5"/>
+<text x="643" y="199" font-size="19" fill="#193754">明细</text>
+<path d="M132 192 H181" stroke="#506782" stroke-width="2.5" fill="none" marker-end="url(#tip)"/>
+<path d="M335 192 H401" stroke="#ce673b" stroke-width="2.5" fill="none" stroke-dasharray="6 5"/>
+<text x="369" y="197" font-size="29" fill="#b74522">×</text>
+<path d="M510 183 H587" stroke="#506782" stroke-width="2.5" fill="none" marker-end="url(#tip)"/>
+<path d="M590 201 H513" stroke="#506782" stroke-width="2.5" fill="none" marker-end="url(#tip)"/>
+</svg>

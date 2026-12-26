@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="262" viewBox="0 0 720 262" role="img" font-family="Microsoft YaHei, PingFang SC, sans-serif" text-anchor="middle">
+<title>清除和整理对连续空间的影响</title>
+<defs><marker id="tip" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3 0 6Z" fill="#506782"/></marker></defs>
+<rect width="720" height="262" rx="16" fill="#f7f9fc"/>
+<text x="84" y="52" font-size="19" fill="#193754">回收前</text>
+<rect x="156" y="21" width="128" height="48" rx="9" fill="#def6ed" stroke="#36a086"/>
+<text x="220" y="52" font-size="19" fill="#193754">A</text>
+<rect x="289" y="21" width="128" height="48" rx="9" fill="#fff0dd" stroke="#e5984c"/>
+<text x="353" y="52" font-size="19" fill="#193754">B</text>
+<rect x="422" y="21" width="128" height="48" rx="9" fill="#def6ed" stroke="#36a086"/>
+<text x="486" y="52" font-size="19" fill="#193754">C</text>
+<rect x="555" y="21" width="128" height="48" rx="9" fill="#fff0dd" stroke="#e5984c"/>
+<text x="619" y="52" font-size="19" fill="#193754">D</text>
+<text x="84" y="121" font-size="19" fill="#193754">标记清除</text>
+<rect x="156" y="90" width="128" height="48" rx="9" fill="#def6ed" stroke="#36a086"/>
+<text x="220" y="121" font-size="19" fill="#193754">A</text>
+<rect x="289" y="90" width="128" height="48" rx="9" fill="#edf1f5" stroke="#a9b6c5"/>
+<text x="353" y="121" font-size="19" fill="#193754">空闲</text>
+<rect x="422" y="90" width="128" height="48" rx="9" fill="#def6ed" stroke="#36a086"/>
+<text x="486" y="121" font-size="19" fill="#193754">C</text>
+<rect x="555" y="90" width="128" height="48" rx="9" fill="#edf1f5" stroke="#a9b6c5"/>
+<text x="619" y="121" font-size="19" fill="#193754">空闲</text>
+<text x="84" y="190" font-size="19" fill="#193754">标记整理</text>
+<rect x="156" y="159" width="128" height="48" rx="9" fill="#def6ed" stroke="#36a086"/>
+<text x="220" y="190" font-size="19" fill="#193754">A</text>
+<rect x="289" y="159" width="128" height="48" rx="9" fill="#def6ed" stroke="#36a086"/>
+<text x="353" y="190" font-size="19" fill="#193754">C</text>
+<rect x="422" y="159" width="128" height="48" rx="9" fill="#edf1f5" stroke="#a9b6c5"/>
+<text x="486" y="190" font-size="19" fill="#193754">空闲</text>
+<rect x="555" y="159" width="128" height="48" rx="9" fill="#edf1f5" stroke="#a9b6c5"/>
+<text x="619" y="190" font-size="19" fill="#193754">空闲</text>
+<text x="485" y="241" font-size="18" fill="#193754">整理后，末尾两格可以一起使用</text>
+</svg>
